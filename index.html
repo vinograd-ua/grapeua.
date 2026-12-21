@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Геннадій Виноград — особиста колекція винограду: чубуки та саджанці</title>
+<meta name="description" content="Особиста колекція винограду Геннадія: чубуки та саджанці з власних маточних кущів. Вирощую сам, відповідаю за кожен сорт. Замовлення через Viber.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Геннадій Виноград — особиста колекція винограду">
+<meta property="og:description" content="Усе вирощую сам: чубуки та саджанці з власних кущів. Відправка Новою поштою.">
+<meta property="og:image" content="https://i.postimg.cc/pr6p2WLx/krasnyi-vinograd-na-vinogradnike-(1).jpg">
+<meta property="og:url" content="https://vinograd-ua.github.io/vinograd-ua/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14231b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍇</text></svg>">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#f6f3ec;
+  --surface:#ffffff;
+  --surface-soft:#efeae0;
+  --ink:#18201b;
+  --ink-muted:#5c655f;
+  --forest:#14281d;
+  --forest-light:#1f3d2c;
+  --gold:#b89655;
+  --gold-light:#d2b47a;
+  --line:rgba(24,32,27,0.12);
+  --line-light:rgba(255,255,255,0.18);
+  --viber:#7360F2;
+  --radius:14px;
+  --shadow-sm:0 4px 16px rgba(20,40,29,0.06);
+  --shadow-md:0 16px 40px rgba(20,40,29,0.12);
+  --shadow-lg:0 28px 70px rgba(12,24,17,0.22);
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Manrope','Segoe UI',system-ui,sans-serif;
+  font-size:15px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:-0.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+
+/* ===== NAV ===== */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  padding:18px 0;
+  transition:all .35s ease;
+}
+.nav.scrolled{
+  background:rgba(20,40,29,0.92);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  padding:12px 0;
+  box-shadow:0 8px 30px rgba(0,0,0,0.18);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+}
+.brand{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.35rem;font-weight:700;letter-spacing:0.14em;
+  color:#fff;text-transform:uppercase;
+  user-select:none;cursor:pointer;
+  display:flex;align-items:center;gap:10px;
+}
+.brand-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
+.nav-actions{display:flex;align-items:center;gap:20px}
+.nav-link{
+  color:rgba(255,255,255,0.88);text-decoration:none;
+  font-size:0.88rem;font-weight:600;letter-spacing:0.03em;
+  transition:.2s;display:inline-flex;align-items:center;gap:7px;
+}
+.nav-link:hover{color:var(--gold-light)}
+.nav-link i{color:var(--gold-light)}
+.lang-switch{
+  display:flex;align-items:center;gap:4px;
+  background:rgba(255,255,255,0.12);
+  border:1px solid var(--line-light);
+  border-radius:50px;padding:3px;
+}
+.lang-btn{
+  background:transparent;border:0;color:rgba(255,255,255,0.75);
+  font-family:inherit;font-size:0.72rem;font-weight:700;letter-spacing:0.08em;
+  padding:5px 11px;border-radius:50px;cursor:pointer;transition:.2s;
+}
+.lang-btn.active{background:var(--gold);color:#14281d}
+
+/* ===== HERO ===== */
+.hero{
+  position:relative;
+  min-height:92vh;
+  display:flex;align-items:center;
+  background:
+    linear-gradient(110deg, rgba(13,26,19,0.92) 0%, rgba(18,36,26,0.78) 48%, rgba(18,36,26,0.42) 100%),
+    url('https://i.postimg.cc/pr6p2WLx/krasnyi-vinograd-na-vinogradnike-(1).jpg') center/cover no-repeat;
+  color:#fff;
+  padding:130px 0 90px;
+}
+.hero::after{
+  content:'';position:absolute;left:0;right:0;bottom:0;height:140px;
+  background:linear-gradient(to top, var(--bg), transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr 0.85fr;gap:48px;align-items:end;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:0.76rem;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;
+  color:var(--gold-light);margin-bottom:22px;
+}
+.hero-kicker::before{content:'';width:34px;height:1px;background:var(--gold-light)}
+.hero h1{
+  font-size:clamp(3rem, 6.2vw, 5.4rem);
+  line-height:0.98;
+  font-weight:600;
+  color:#fff;
+  margin-bottom:26px;
+}
+.hero h1 em{font-style:italic;color:var(--gold-light);font-weight:500}
+.hero-lead{
+  font-size:1.08rem;
+  line-height:1.75;
+  color:rgba(255,255,255,0.86);
+  max-width:520px;
+  margin-bottom:38px;
+}
+.hero-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.btn-gold{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--gold);color:#14281d;
+  padding:16px 32px;border-radius:50px;
+  font-size:0.82rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
+  text-decoration:none;border:0;cursor:pointer;
+  transition:all .25s ease;
+  box-shadow:0 10px 28px rgba(184,150,85,0.35);
+}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-glass{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,0.1);
+  border:1px solid rgba(255,255,255,0.35);
+  color:#fff;padding:15px 26px;border-radius:50px;
+  font-size:0.82rem;font-weight:600;letter-spacing:0.06em;
+  text-decoration:none;backdrop-filter:blur(8px);
+  transition:.25s;
+}
+.btn-glass:hover{background:rgba(255,255,255,0.2);border-color:#fff}
+.btn-glass i{color:#ff5e5e}
+
+.hero-card{
+  justify-self:end;
+  width:100%;max-width:380px;
+  background:rgba(16,32,23,0.68);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,0.18);
+  border-radius:18px;
+  padding:28px;
+  box-shadow:var(--shadow-lg);
+}
+.hero-card-label{
+  font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--gold-light);font-weight:700;margin-bottom:14px;
+}
+.hero-stat-list{display:flex;flex-direction:column;gap:16px}
+.hero-stat{
+  display:flex;align-items:flex-start;gap:14px;
+  padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,0.12);
+}
+.hero-stat:last-child{padding-bottom:0;border-bottom:0}
+.hero-stat i{
+  color:var(--gold-light);font-size:1.1rem;margin-top:3px;
+  width:22px;text-align:center;
+}
+.hero-stat strong{display:block;font-size:0.95rem;color:#fff;font-weight:600}
+.hero-stat span{display:block;font-size:0.82rem;color:rgba(255,255,255,0.72)}
+
+/* ===== SECTION HEADERS ===== */
+.sec{padding:92px 0;position:relative}
+.sec-head{
+  display:flex;justify-content:space-between;align-items:end;
+  gap:24px;flex-wrap:wrap;margin-bottom:44px;
+}
+.sec-eyebrow{
+  font-size:0.74rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:10px;display:block;
+}
+.sec h2{
+  font-size:clamp(2.4rem, 4.4vw, 3.6rem);
+  line-height:1.05;color:var(--forest);
+}
+.sec-sub{color:var(--ink-muted);max-width:440px;font-size:0.96rem}
+
+/* ===== STEPS ===== */
+.steps-strip{
+  margin-top:-28px;position:relative;z-index:5;
+}
+.steps-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  background:var(--surface);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow-md);
+  border:1px solid var(--line);
+  overflow:hidden;
+}
+.step{
+  padding:28px 30px;position:relative;
+  border-right:1px solid var(--line);
+}
+.step:last-child{border-right:0}
+.step-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2.4rem;line-height:1;font-weight:600;color:var(--gold);
+  margin-bottom:10px;
+}
+.step h3{font-family:'Manrope',sans-serif;font-size:0.98rem;font-weight:700;color:var(--forest);margin-bottom:6px}
+.step p{font-size:0.86rem;color:var(--ink-muted);line-height:1.55}
+
+/* ===== CONTROLS ===== */
+.toolbar{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:16px;flex-wrap:wrap;margin-bottom:30px;
+}
+.search-wrap{position:relative;flex:1;min-width:260px;max-width:420px}
+.search-wrap input{
+  width:100%;padding:14px 44px;
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:50px;font-family:inherit;font-size:0.94rem;
+  color:var(--ink);outline:none;transition:.2s;
+  box-shadow:var(--shadow-sm);
+}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(184,150,85,0.14)}
+.search-icon{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--gold)}
+.search-clear{
+  position:absolute;right:12px;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;border:0;
+  background:var(--surface-soft);color:var(--ink-muted);
+  cursor:pointer;display:none;align-items:center;justify-content:center;
+}
+.search-clear.show{display:flex}
+.search-clear:hover{background:#d9534f;color:#fff}
+.search-count{font-size:0.86rem;color:var(--ink-muted);font-weight:500}
+
+.filters{display:flex;flex-direction:column;gap:10px;margin-bottom:30px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-title{font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--ink-muted);font-weight:700;margin-right:4px}
+.chip{
+  background:var(--surface);border:1px solid var(--line);
+  color:var(--forest);border-radius:50px;padding:7px 16px;
+  font-family:inherit;font-size:0.82rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--gold)}
+.chip.on{background:var(--forest);border-color:var(--forest);color:#fff}
+
+/* ===== PRODUCT CARDS ===== */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(320px, 1fr));
+  gap:30px;
+}
+.product{
+  background:var(--surface);
+  border-radius:18px;
+  border:1px solid var(--line);
+  overflow:hidden;
+  display:flex;flex-direction:column;
+  box-shadow:var(--shadow-sm);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+.product-gallery{
+  position:relative;aspect-ratio:4/3;background:var(--surface-soft);overflow:hidden;
+}
+.product-gallery img{
+  width:100%;height:100%;object-fit:cover;
+  position:absolute;inset:0;opacity:0;transition:opacity .45s ease, transform .6s ease;
+  pointer-events:none;
+}
+.product-gallery img.active{opacity:1;pointer-events:auto;cursor:zoom-in}
+.product:hover .product-gallery img.active{transform:scale(1.03)}
+.badge-float{
+  position:absolute;top:14px;left:14px;z-index:3;
+  background:var(--forest);color:var(--gold-light);
+  font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;
+  padding:5px 11px;border-radius:50px;
+}
+.badge-stock{
+  position:absolute;top:14px;right:14px;z-index:3;
+  font-size:0.7rem;font-weight:700;padding:5px 11px;border-radius:50px;
+}
+.badge-stock.order{background:#fef3c7;color:#92400e}
+.badge-stock.out{background:#e5e7eb;color:#4b5563}
+.gallery-controls{
+  position:absolute;bottom:12px;left:50%;transform:translateX(-50%);z-index:3;
+  display:flex;gap:7px;padding:5px 10px;
+  background:rgba(16,32,23,0.45);backdrop-filter:blur(6px);border-radius:50px;
+}
+.gallery-btn{
+  width:8px;height:8px;border-radius:50%;border:0;
+  background:rgba(255,255,255,0.5);cursor:pointer;padding:0;transition:.2s;
+}
+.gallery-btn.active{background:var(--gold-light);width:18px;border-radius:4px}
+
+.card-body{padding:22px 22px 20px;display:flex;flex-direction:column;flex:1}
+.product h3{
+  font-size:1.55rem;line-height:1.15;color:var(--forest);margin-bottom:8px;
+}
+.short{font-size:0.88rem;color:var(--ink-muted);line-height:1.55;margin-bottom:18px;min-height:2.7em}
+
+.kind{
+  display:flex;background:var(--surface-soft);border-radius:50px;padding:4px;margin-bottom:16px;
+}
+.kind-btn{
+  flex:1;border:0;border-radius:50px;background:transparent;
+  font-family:inherit;font-size:0.8rem;font-weight:700;
+  padding:8px 10px;color:var(--ink-muted);cursor:pointer;transition:.2s;
+}
+.kind-btn.on{background:var(--forest);color:#fff;box-shadow:0 3px 10px rgba(20,40,29,0.2)}
+
+.price-row{
+  display:flex;align-items:baseline;justify-content:space-between;
+  margin-bottom:16px;
+}
+.price{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2rem;font-weight:700;color:var(--ink);line-height:1;
+}
+.price small{
+  font-family:'Manrope',sans-serif;font-size:0.76rem;color:var(--ink-muted);
+  font-weight:500;margin-left:6px;
+}
+.price-ask{font-family:'Manrope',sans-serif;font-size:0.9rem;color:var(--ink-muted);font-weight:600}
+
+.product-actions{display:flex;gap:8px;align-items:center;margin-top:auto}
+.qty-input{
+  width:56px;height:44px;border:1px solid var(--line);border-radius:50px;
+  text-align:center;font-family:inherit;font-weight:600;font-size:0.92rem;background:var(--bg);
+}
+.add-btn{
+  flex:1;height:44px;background:var(--forest);color:#fff;border:0;border-radius:50px;
+  font-family:inherit;font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
+  cursor:pointer;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+}
+.add-btn:hover{background:var(--gold);color:#14281d}
+.add-btn:disabled{opacity:.45;cursor:not-allowed}
+.ask-link{text-decoration:none}
+.info-btn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:var(--surface);color:var(--forest);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.info-btn:hover{border-color:var(--gold);color:var(--gold)}
+
+.video-link{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  margin-top:14px;padding-top:14px;border-top:1px solid var(--line);
+  font-size:0.84rem;font-weight:600;color:var(--forest);text-decoration:none;
+}
+.video-link i{color:#cc0000;font-size:1.1rem}
+.video-link:hover{color:var(--gold)}
+
+.product-description{
+  display:none;padding:18px 22px;background:#faf8f3;
+  border-top:1px solid var(--line);font-size:0.87rem;color:var(--ink-muted);
+}
+.product-description.open{display:block}
+.product-description ul{list-style:none;display:grid;grid-template-columns:1fr;gap:6px}
+.product-description li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:4px}
+.product-description li strong{color:var(--ink);font-weight:600}
+.product[data-t="s"] .pk-c,.product[data-t="s"] .buy-c,.product:not([data-t="s"]) .pk-s,.product:not([data-t="s"]) .buy-s{display:none!important}
+.empty-results{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--ink-muted)}
+.empty-results i{font-size:3rem;opacity:.25;margin-bottom:14px;display:block}
+
+/* ===== VIDEO SECTION ===== */
+.video-sec{
+  background:var(--forest);
+  color:#fff;
+  padding:88px 0;
+  margin-top:40px;
+}
+.video-grid{
+  display:grid;grid-template-columns:0.85fr 1.15fr;gap:48px;align-items:center;
+}
+.video-sec .sec-eyebrow{color:var(--gold-light)}
+.video-sec h2{color:#fff;margin-bottom:16px}
+.video-lead{color:rgba(255,255,255,0.78);font-size:1.02rem;line-height:1.7;margin-bottom:28px}
+.video-frame{
+  border-radius:16px;overflow:hidden;background:#000;
+  box-shadow:0 28px 60px rgba(0,0,0,0.4);
+  border:1px solid rgba(255,255,255,0.12);
+}
+.video-frame iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#0e1d15;color:rgba(255,255,255,0.75);
+  padding:46px 0;text-align:center;
+}
+footer .foot-inner{
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+}
+.foot-yt{
+  color:var(--gold-light);text-decoration:none;font-weight:600;
+  display:inline-flex;align-items:center;gap:8px;font-size:0.95rem;
+}
+.foot-yt:hover{color:#fff}
+.foot-copy{font-size:0.85rem}
+.foot-copy a{color:#fff;text-decoration:none}
+
+/* ===== CART ===== */
+.cart-toggle{
+  position:fixed;right:22px;bottom:22px;z-index:1001;
+  background:var(--forest);color:#fff;
+  width:62px;height:62px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.25rem;cursor:pointer;
+  border:2px solid var(--gold);
+  box-shadow:0 12px 30px rgba(20,40,29,0.38);
+  transition:.2s;
+}
+.cart-toggle:hover{transform:scale(1.06)}
+.cart-toggle.pulse{animation:pulse .45s}
+@keyframes pulse{50%{transform:scale(1.18)}}
+#cart-count{
+  position:absolute;top:-4px;right:-4px;
+  background:var(--gold);color:#14281d;
+  min-width:22px;height:22px;border-radius:50%;
+  display:none;align-items:center;justify-content:center;
+  font-size:0.72rem;font-weight:800;border:2px solid #fff;
+}
+#cart-container{
+  position:fixed;bottom:96px;right:22px;z-index:1000;
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:16px;padding:22px;width:380px;max-width:calc(100vw - 32px);
+  max-height:78vh;overflow-y:auto;
+  box-shadow:var(--shadow-lg);display:none;
+}
+#cart-container.show{display:block}
+#cart-container h3{
+  color:var(--forest);font-size:1.6rem;
+  border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px;
+}
+.cart-close{float:right;background:none;border:0;font-size:20px;cursor:pointer;color:var(--ink-muted)}
+.cart-item{padding:10px 0;border-bottom:1px solid var(--line)}
+.cart-item:last-child{border-bottom:0}
+.cart-item-name{font-weight:700;font-size:0.92rem;color:var(--forest)}
+.cart-item em{font-style:normal;color:var(--ink-muted);font-weight:500}
+.cart-item-sub{font-size:0.82rem;color:var(--ink-muted);margin:3px 0 8px}
+.cart-item-controls{display:flex;align-items:center;gap:6px}
+.qty-btn{background:var(--forest);color:#fff;border:0;border-radius:50%;width:26px;height:26px;cursor:pointer;font-weight:700}
+.qty-val{min-width:26px;text-align:center;font-weight:700}
+.rm{background:#ef4444;color:#fff;border:0;border-radius:50%;width:26px;height:26px;cursor:pointer;margin-left:auto}
+#cart-total{
+  font-size:1.25rem;color:var(--forest);text-align:right;
+  padding-top:12px;border-top:2px solid var(--forest);margin-top:10px;
+}
+#cart-viber-btn{
+  background:var(--viber);color:#fff;padding:14px;border:0;border-radius:50px;
+  font-family:inherit;font-size:0.9rem;font-weight:700;width:100%;
+  cursor:pointer;margin-top:14px;
+}
+#cart-viber-btn:disabled{background:#ccc;cursor:not-allowed}
+
+/* ===== MODALS / NOTIFY ===== */
+.viber-modal{
+  position:fixed;inset:0;background:rgba(10,20,14,0.82);backdrop-filter:blur(4px);
+  z-index:2000;display:flex;align-items:center;justify-content:center;padding:16px;
+}
+.viber-modal-content{
+  background:var(--surface);border-radius:16px;max-width:520px;width:100%;
+  max-height:92vh;overflow-y:auto;position:relative;box-shadow:var(--shadow-lg);
+}
+.viber-modal-close{
+  position:absolute;top:12px;right:12px;background:var(--surface-soft);border:0;
+  font-size:22px;cursor:pointer;color:var(--ink-muted);width:36px;height:36px;border-radius:50%;
+}
+.order-text{
+  width:100%;height:200px;padding:12px;border:1px solid var(--line);
+  border-radius:10px;font-family:inherit;font-size:14px;resize:vertical;background:var(--bg);
+}
+.notification{
+  position:fixed;bottom:26px;left:22px;max-width:calc(100vw - 110px);
+  background:var(--forest);color:#fff;padding:13px 22px;border-radius:50px;
+  font-weight:600;font-size:0.9rem;z-index:3000;box-shadow:var(--shadow-md);
+}
+.notification.error{background:#d9534f}
+.lightbox{
+  position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:5000;
+  display:flex;align-items:center;justify-content:center;padding:16px;cursor:zoom-out;
+}
+.lightbox img{max-width:100%;max-height:100%;border-radius:8px}
+
+/* ===== ADMIN ===== */
+#admin-overlay{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9999;display:flex;align-items:center;justify-content:center;padding:15px}
+.adm-panel{background:#fff;border-radius:12px;width:100%;max-width:900px;max-height:95vh;display:flex;flex-direction:column;overflow:hidden}
+.adm-header{background:var(--forest);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.adm-header h2{margin:0;font-size:1.15em;color:#fff;font-family:'Manrope',sans-serif}
+.adm-actions{display:flex;gap:8px;flex-wrap:wrap}
+.adm-btn{padding:8px 14px;border:none;border-radius:6px;cursor:pointer;font-weight:600;font-size:12px}
+.adm-btn-add{background:#27ae60;color:#fff}
+.adm-btn-export{background:var(--viber);color:#fff}
+.adm-btn-import{background:#f39c12;color:#fff}
+.adm-btn-close{background:rgba(255,255,255,.2);color:#fff}
+.adm-note{background:#fff3cd;border-left:4px solid #ffc107;padding:10px 15px;font-size:12px;color:#856404}
+.adm-list{flex:1;overflow-y:auto}
+.adm-row{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid #eee;font-size:13px}
+.adm-row-name{flex:1;font-weight:600}
+.adm-row-price{color:var(--forest);font-weight:bold;width:80px;text-align:right}
+.adm-mini{padding:5px 9px;border:none;border-radius:5px;cursor:pointer;font-size:11px;font-weight:600}
+.adm-mini-edit{background:var(--forest);color:#fff}
+.adm-mini-del{background:#e74c3c;color:#fff}
+.adm-edit-form{padding:22px;overflow-y:auto}
+.adm-edit-form h3{color:var(--forest);margin-bottom:16px;font-family:'Manrope',sans-serif}
+.adm-field{margin-bottom:13px}
+.adm-field label{display:block;font-weight:600;font-size:12px;color:#555;margin-bottom:4px;text-transform:uppercase}
+.adm-field input,.adm-field textarea,.adm-field select{width:100%;padding:9px 11px;border:1px solid #ccc;border-radius:6px;font-size:14px;font-family:inherit}
+.adm-grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.adm-save-row{display:flex;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid #eee}
+.adm-save-btn{flex:1;background:var(--forest);color:#fff;padding:13px;border:none;border-radius:6px;font-weight:bold;font-size:15px;cursor:pointer}
+.adm-cancel-btn{background:#f0f0f0;color:#555;padding:13px 20px;border:none;border-radius:6px;font-weight:600;cursor:pointer}
+.adm-json-modal{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:10001;display:flex;align-items:center;justify-content:center;padding:15px}
+.adm-json-box{background:#fff;border-radius:10px;padding:22px;max-width:700px;width:100%;max-height:90vh;overflow-y:auto}
+.adm-json-box h3{color:var(--forest);margin-bottom:12px;font-family:'Manrope',sans-serif}
+.adm-json-box textarea{width:100%;height:250px;padding:10px;border:1px solid #ccc;border-radius:6px;font-family:Consolas,monospace;font-size:12px}
+.adm-json-box button{padding:11px 18px;border:none;border-radius:6px;font-weight:600;cursor:pointer;margin-top:10px;margin-right:8px;font-size:14px}
+
+@media(max-width:920px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-card{justify-self:start;max-width:100%}
+  .steps-grid{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:0}
+  .video-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .hero{min-height:auto;padding:110px 0 68px}
+  .nav-link.phone-hide{display:none}
+  .sec{padding:68px 0}
+  .products{grid-template-columns:1fr}
+  .adm-grid2{grid-template-columns:1fr}
+  #cart-container{right:16px;left:16px;width:auto}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <div class="brand site-title"><span class="brand-dot"></span><span class="lang" data-uk="Геннадій Виноград" data-ru="Геннадий Виноград">Геннадій Виноград</span></div>
+    <div class="nav-actions">
+      <a class="nav-link phone-hide" href="viber://chat?number=%2B380683672422"><i class="fab fa-viber"></i> 068 367 24 22</a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="uk">УКР</button>
+        <button class="lang-btn" data-lang="ru">РУС</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="hero-kicker lang" data-uk="З моєї лози — у ваш сад" data-ru="От моей лозы — к вашему саду">З моєї лози — у ваш сад</p>
+      <h1 class="lang" data-uk="Особиста колекція винограду" data-ru="Личная коллекция винограда">Особиста колекція винограду</h1>
+      <p class="hero-lead lang" data-uk="Усе вирощую сам: від догляду за маточними кущами до зберігання та відправки лози. Пишіть у Viber — підкажу по сортах і наявності." data-ru="Всё выращиваю сам: от ухода за маточными кустами до хранения и отправки лозы. Пишите в Viber — подскажу по сортам и наличию.">Усе вирощую сам: від догляду за маточними кущами до зберігання та відправки лози. Пишіть у Viber — підкажу по сортах і наявності.</p>
+      <div class="hero-cta">
+        <a class="btn-gold lang" href="#catalog" data-uk="Дивитись каталог" data-ru="Смотреть каталог">Дивитись каталог</a>
+        <a class="btn-glass" href="https://www.youtube.com/@gen_vin?sub_confirmation=1" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> <span class="lang" data-uk="YouTube канал" data-ru="YouTube канал">YouTube канал</span></a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-label lang" data-uk="Чому замовляють у мене" data-ru="Почему заказывают у меня">Чому замовляють у мене</div>
+      <div class="hero-stat-list">
+        <div class="hero-stat">
+          <i class="fas fa-seedling"></i>
+          <div>
+            <strong class="lang" data-uk="Власні маточні кущі" data-ru="Собственные маточные кусты">Власні маточні кущі</strong>
+            <span class="lang" data-uk="Чесна сортність, перевірена роками" data-ru="Честная сортность, проверенная годами">Чесна сортність, перевірена роками</span>
+          </div>
+        </div>
+        <div class="hero-stat">
+          <i class="fas fa-box-open"></i>
+          <div>
+            <strong class="lang" data-uk="Відправка Новою поштою" data-ru="Отправка Новой почтой">Відправка Новою поштою</strong>
+            <span class="lang" data-uk="Надійне пакування по всій Україні" data-ru="Надёжная упаковка по всей Украине">Надійне пакування по всій Україні</span>
+          </div>
+        </div>
+        <div class="hero-stat">
+          <i class="fab fa-viber"></i>
+          <div>
+            <strong class="lang" data-uk="Особистий зв'язок у Viber" data-ru="Личная связь в Viber">Особистий зв'язок у Viber</strong>
+            <span class="lang" data-uk="Сам підтверджую наявність і консультую" data-ru="Сам подтверждаю наличие и консультирую">Сам підтверджую наявність і консультую</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="steps-strip">
+  <div class="wrap">
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3 class="lang" data-uk="Оберіть сорти" data-ru="Выберите сорта">Оберіть сорти</h3>
+        <p class="lang" data-uk="У кожній картці виберіть «Чубук» або «Саджанець» та додайте потрібну кількість у кошик." data-ru="В каждой карточке выберите «Черенок» или «Саженец» и добавьте нужное количество в корзину.">У кожній картці виберіть «Чубук» або «Саджанець» та додайте потрібну кількість у кошик.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3 class="lang" data-uk="Сформуйте заявку" data-ru="Сформируйте заявку">Сформуйте заявку</h3>
+        <p class="lang" data-uk="Відкрийте кошик у правому нижньому куті та натисніть «Оформити» — текст збереться сам." data-ru="Откройте корзину в правом нижнем углу и нажмите «Оформить» — текст соберётся сам.">Відкрийте кошик у правому нижньому куті та натисніть «Оформити» — текст збереться сам.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3 class="lang" data-uk="Надішліть у Viber" data-ru="Отправьте в Viber">Надішліть у Viber</h3>
+        <p class="lang" data-uk="Вставте готовий список у чат — я відповім, підтверджу наявність і відправлю Новою поштою." data-ru="Вставьте готовый список в чат — я отвечу, подтвержу наличие и отправлю Новой почтой.">Вставте готовий список у чат — я відповім, підтверджу наявність і відправлю Новою поштою.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="catalog">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="sec-eyebrow lang" data-uk="Каталог 2026" data-ru="Каталог 2026">Каталог 2026</span>
+        <h2 class="lang" data-uk="Мої сорти" data-ru="Мои сорта">Мої сорти</h2>
+      </div>
+      <p class="sec-sub lang" data-uk="Шукайте за назвою, терміном дозрівання або кольором ягоди. Натисніть на іконку інформації, щоб відкрити опис." data-ru="Ищите по названию, сроку созревания или цвету ягоды. Нажмите на иконку информации, чтобы открыть описание.">Шукайте за назвою, терміном дозрівання або кольором ягоди. Натисніть на іконку інформації, щоб відкрити опис.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-wrap">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="search-input" autocomplete="off">
+        <button class="search-clear" id="search-clear" onclick="APP.clearSearch()" aria-label="Очистити">✕</button>
+      </div>
+      <div class="search-count" id="search-count"></div>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="products" id="products-container"></div>
+  </div>
+</section>
+
+<section class="video-sec">
+  <div class="wrap video-grid">
+    <div>
+      <span class="sec-eyebrow lang" data-uk="YouTube канал" data-ru="YouTube канал">YouTube канал</span>
+      <h2 class="lang" data-uk="Як ростуть мої сорти" data-ru="Как растут мои сорта">Як ростуть мої сорти</h2>
+      <p class="video-lead lang" data-uk="Показую кущі вживу: сигналки, навантаження, терміни дозрівання та реальний догляд без прикрас." data-ru="Показываю кусты вживую: сигналки, нагрузку, сроки созревания и реальный уход без прикрас.">Показую кущі вживу: сигналки, навантаження, терміни дозрівання та реальний догляд без прикрас.</p>
+      <a class="btn-gold" href="https://www.youtube.com/@gen_vin?sub_confirmation=1" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> <span class="lang" data-uk="Підписатися на канал" data-ru="Подписаться на канал">Підписатися на канал</span></a>
+    </div>
+    <div class="video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UU3Wzz8Z4-1Rg1m8QHjVAelQ" title="YouTube: Геннадій Виноград" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <a class="foot-yt" href="https://www.youtube.com/@gen_vin" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> youtube.com/@gen_vin</a>
+    <p class="foot-copy"><i class="fas fa-seedling"></i> © <span id="year">2026</span> <span class="lang" data-uk="Геннадій Виноград" data-ru="Геннадий Виноград">Геннадій Виноград</span> · <a href="tel:+380683672422">068 367 24 22</a></p>
+  </div>
+</footer>
+
+<button class="cart-toggle" onclick="APP.toggleCart()" aria-label="Кошик"><i class="fas fa-shopping-bag"></i><span id="cart-count">0</span></button>
+
+<div id="cart-container">
+  <h3><button class="cart-close" onclick="APP.toggleCart()" aria-label="Закрити">✕</button><span class="lang" data-uk="Кошик" data-ru="Корзина">Кошик</span></h3>
+  <div id="cart-items"></div>
+  <div id="cart-total"><span class="lang" data-uk="Сума:" data-ru="Сумма:">Сума:</span> 0 ₴</div>
+  <button id="cart-viber-btn" onclick="APP.sendViberOrder()" disabled><i class="fab fa-viber"></i> <span class="lang" data-uk="Оформити замовлення" data-ru="Оформить заказ">Оформити замовлення</span></button>
+</div>
+
+<script>
+window.PRODUCTS = [
+{"id":"arra34","name":"Кишмиш АРРА 34 (ARRA Yum!bo)","price":800,"cat":"new","img":["https://i.postimg.cc/Xr6JR4TX/ARRA-YUMBO-5.jpg","https://i.postimg.cc/RWxFk4jF/ARRA-Yumbo-San-Luca-OP-Giuliano-3.jpg"],"short_uk":"Крупний світло-зелений безнасінний кишмиш із хрусткою м'якоттю","short_ru":"Крупный светло-зелёный бессемянный кишмиш с хрустящей мякотью","desc_uk":"ARRA Yum!bo (АРРА 34, Юмбо) — столовий безнасінний сорт селекції ARRA. Назва поєднує слова «yummy» і «jumbo»: ягоди дуже великі (22–24 мм), подовжені, світло-зелені, з тонкою шкіркою, м'якоть м'ясиста й хрустка, смак солодкий, натуральний. За даними селекціонера, сорт дозріває між ARRA Sugar Drop та ARRA Sweeties. У патентному описі зазначено, що кущ добре переносить холод, посуху та спеку, але чутливий до прямого сонця і вітру. Також підходить для золотистих родзинок.","desc_ru":"ARRA Yum!bo (АРРА 34, Юмбо) — столовый бессемянный сорт селекции ARRA. Название объединяет слова «yummy» и «jumbo»: ягоды очень крупные (22–24 мм), удлинённые, светло-зелёные, с тонкой кожицей, мякоть мясистая и хрустящая, вкус сладкий, натуральный. По данным селекционера, сорт созревает между ARRA Sugar Drop и ARRA Sweeties. В патентном описании указано, что куст хорошо переносит холод, засуху и жару, но чувствителен к прямому солнцу и ветру. Также подходит для золотистого изюма.","specs":[["Тип:","Тип:","кишмиш (безнасінний)","кишмиш (бессемянный)"],["Термін:","Срок:","ранній – ранньо-середній","ранний – ранне-средний"],["Селекція:","Селекция:","ARRA, 2011 рік","ARRA, 2011 год"],["Розмір ягоди:","Размер ягоды:","22–24 мм","22–24 мм"],["Колір:","Цвет:","світло-зелений","светло-зелёный"],["Форма ягоди:","Форма ягоды:","подовжена","удлинённая"],["М'якоть:","Мякоть:","м'ясиста, хрустка","мясистая, хрустящая"],["Смак:","Вкус:","солодкий, натуральний","сладкий, натуральный"],["Кожиця:","Кожица:","тонка","тонкая"],["Врожайність:","Урожайность:","висока","высокая"],["Транспортабельність:","Транспортабельность:","добра","хорошая"]]},
+{"id":"shugra48","name":"Кишмиш Шугра 48","price":1200,"cat":"new","img":["https://i.postimg.cc/Jn71gSc0/midnight-beauty-seedless-black-grape-6843.jpg","https://i.postimg.cc/C1ZFSktm/a0f4ae4b-6c18-470f-aed3-3797ecc3ed93.jpg"],"short_uk":"Класичний чорний кишмиш преміум-класу","short_ru":"Классический черный кишмиш премиум-класса","desc_uk":"Кишмиш Шугра 48 (Sugra 48) — пізньостиглий безнасінний сорт винограду американської селекції (Sun World). Грона середнього розміру, стійкі до осипання. Ягоди великі, овальні, чорного або чорно-фіолетового кольору. М'якоть м'ясиста, соковита, з солодким гармонійним смаком. Відзначається відмінною лёжкістю та транспортабельністю. Дозріває у вересні-листопаді.","desc_ru":"Кишмиш Шугра 48 (Sugra 48) — позднеспелый бессемянный сорт винограда американской селекции (Sun World). Грозди среднего размера, устойчивы к осыпанию. Ягоды крупные, овальные, чёрного или чёрно-фиолетового цвета. Мякоть мясистая, сочная, со сладким гармоничным вкусом. Отличается отличной лёжкостью и транспортабельностью. Созревает в сентябре-ноябре.","specs":[["Термін:","Срок:","середньоранній","среднеранний"],["Вага грона:","Вес грозди:","700–1200 г","700–1200 г"],["Колір:","Цвет:","чорний","черный"]]},
+{"id":"itum9","name":"Кишмиш ІТУМ 9","price":1000,"cat":"new","img":["https://i.postimg.cc/TYXHF1wt/maxresdefault.jpg"],"short_uk":"Пізній хрусткий червоний кишмиш","short_ru":"Поздний хрустящий красный кишмиш","desc_uk":"Кишмиш ІТУМ 9 (ITUM 9) — столовий безнасінний сорт іспанської селекції (ITUM, Мурсія). Середньораннього терміну дозрівання. Ягоди великі (7–10 г), темного кольору. М'якоть м'ясиста, смак приємний, гармонійний. Кущі сильнорослі. Морозостійкість до -23°C. Цвітіння обох статей, запилення рівномірне.","desc_ru":"Кишмиш ИТУМ 9 (ITUM 9) — столовый бессемянный сорт испанской селекции (ITUM, Мурсия). Среднераннего срока созревания. Ягоды крупные (7–10 г), тёмного цвета. Мякоть мясистая, вкус приятный, гармоничный. Кусты сильнорослые. Морозостойкость до -23°C. Цветение обоеполое, опыление равномерное.","specs":[["Термін:","Срок:","пізній","поздний"],["Колір:","Цвет:","темно-червоний","темно-красный"]]},
+{"id":"ratatouille","name":"Кишмиш Рататуй","price":100,"cat":"","img":["https://i.postimg.cc/4dct3Tvx/cotton-candy.jpg"],"short_uk":"Ранньо-середній білий з карамельним смаком","short_ru":"Ранне-средний белый с карамельным вкусом","desc_uk":"Кишмиш Рататуй — безнасінний столовий сорт середнього терміну дозрівання. Ягоди овальної форми, масою 5–7 г (до 8,5 г), світло-жовтого кольору, на сонці набувають янтарного відтінку. М'якоть м'ясисто-сочна, щільної консистенції. Смак насичений, з карамельним привкусом. Сахаронакопичення близько 20%. Врожайність висока. Морозостійкість до -21°C. Стійкість до хвороб підвищена.","desc_ru":"Кишмиш Рататуй — бессемянный столовый сорт среднего срока созревания. Ягоды овальной формы, массой 5–7 г (до 8,5 г), светло-жёлтого цвета, на солнце приобретают янтарный оттенок. Мякоть мясисто-сочная, плотной консистенции. Вкус насыщенный, с карамельным привкусом. Сахаронакопление около 20%. Урожайность высокая. Морозостойкость до -21°C. Устойчивость к болезням повышенная.","specs":[["Термін:","Срок:","ранньо-середній","ранне-средний"],["Смак:","Вкус:","карамельний","карамельный"]]},
+{"id":"lamborghini","name":"Кишмиш Ламборджини","price":150,"cat":"new","img":["https://i.postimg.cc/KjkZbZt3/33a328cd-b5fe-4fea-880b-74c1dc2e9658.jpg","https://i.postimg.cc/Zqb4RPrN/bf0a91bd-315c-43cc-b5a9-7f9346e6f8d3.jpg","https://i.postimg.cc/qq3dY1d5/Lamborghini-grozd.jpg"],"short_uk":"Сучасний безкісточковий сорт з ефектним виглядом","short_ru":"Современный бессемянный сорт с эффектным видом","desc_uk":"Кишмиш Ламборджини (IFG 29) — безнасінний столовий сорт американської селекції (International Fruit Genetics). Ранньо-середнього терміну дозрівання. Грона великі, масою 800–1500 г. Ягоди подовжені із загостреним кінцем, жовто-зеленого кольору, середньою масою 6–9 г. М'якоть м'ясиста, досить щільна. Смак гармонійний, солодкий, освіжаючий. Врожайність висока. Відзначається доброю лёжкістю та транспортабельністю.","desc_ru":"Кишмиш Ламборджини (IFG 29) — бессемянный столовый сорт американской селекции (International Fruit Genetics). Ранне-среднего срока созревания. Грозди крупные, массой 800–1500 г. Ягоды удлинённые с заострённым концом, жёлто-зелёного цвета, средней массой 6–9 г. Мякоть мясистая, достаточно плотная. Вкус гармоничный, сладкий, освежающий. Урожайность высокая. Отличается хорошей лёжкостью и транспортабельностью.","specs":[["Термін:","Срок:","ранньо-середній","ранне-средний"],["Вага грона:","Вес грозди:","800–1500 г","800–1500 г"],["Вага ягоди:","Вес ягоды:","7–9 г","7–9 г"],["Колір:","Цвет:","золотисто-жовтий","золотисто-желтый"]]},
+{"id":"alice","name":"Кишмиш Аліса в Країні чудес","price":100,"cat":"new","img":["https://i.postimg.cc/cJt2dXH8/118adbdb-5f12-45f9-a550-3eac835c2582.jpg","https://i.postimg.cc/44QM4KJ8/alisa.jpg"],"short_uk":"Безнасінний сорт з привабливим товарним виглядом","short_ru":"Бессемянный сорт с привлекательным товарным видом","desc_uk":"Кишмиш Аліса в Країні чудес (Allison™ / Sheegene 20) — високоякісний безнасінний столовий сорт американської селекції. Середньораннього або середньопізнього терміну дозрівання. Грона великі, масою 700–1500 г, конічної форми. Ягоди овальні, червоного кольору, масою 6–9 г (діаметром 20–25 мм). М'якоть щільна, хрустка, смак гармонійний з фруктовими нотками. Транспортабельність висока, товарний вигляд відмінний. Морозостійкість до -18°C.","desc_ru":"Кишмиш Алиса в Стране чудес (Allison™ / Sheegene 20) — высококачественный бессемянный столовый сорт американской селекции. Среднераннего или среднепозднего срока созревания. Грозди крупные, массой 700–1500 г, конической формы. Ягоды овальные, красного цвета, массой 6–9 г (диаметром 20–25 мм). Мякоть плотная, хрустящая, вкус гармоничный с фруктовыми нотками. Транспортабельность высокая, товарный вид отличный. Морозостойкость до -18°C.","specs":[["Термін:","Срок:","середньо-ранній","средне-ранний"],["Вага грона:","Вес грозди:","700–1200 г","700–1200 г"],["Вага ягоди:","Вес ягоды:","6–9 г","6–9 г"],["Колір:","Цвет:","біло-жовтий","бело-желтый"]]},
+{"id":"nutcracker","name":"Кишмиш Щелкунчик","price":100,"cat":"new","img":["https://i.postimg.cc/YSfrprj6/5b9a4885-891e-450d-8783-fc2aba32e221.jpg","https://i.postimg.cc/HsqdXcyc/youtu-be-Ide-4ti-F5ew-(1).jpg"],"short_uk":"Безнасінний сорт з великими гронами та хрумкою м'якоттю","short_ru":"Бессемянный сорт с крупными гроздьями и хрустящей мякотью","desc_uk":"Кишмиш Щелкунчик (ARRA 29) — сучасний безнасінний столовий сорт американської селекції. Середнього терміну дозрівання (125–130 днів). Кущі сильнорослі. Ягоди масою 8–12 г, слабоовальні, рожевого або темно-червоного (бордового, темно-фіолетового) кольору. М'якоть щільна, м'ясиста, хрустка, смак гармонійний. Урожайність дуже висока. Транспортабельність висока, добре зберігається. Морозостійкість до -20°C.","desc_ru":"Кишмиш Щелкунчик (ARRA 29) — современный бессемянный столовый сорт американской селекции. Среднего срока созревания (125–130 дней). Кусты сильнорослые. Ягоды массой 8–12 г, слабоовальные, розового или тёмно-красного (бордового, тёмно-фиолетового) цвета. Мякоть плотная, мясистая, хрустящая, вкус гармоничный. Урожайность очень высокая. Транспортабельность высокая, хорошо хранится. Морозостойкость до -20°C.","specs":[["Термін:","Срок:","середньо-ранній","средне-ранний"],["Вага грона:","Вес грозди:","700–1300 г","700–1300 г"],["Колір:","Цвет:","темно-фіолетовий","темно-фиолетовый"]]},
+{"id":"ararat","name":"Кишмиш Арарат","price":100,"cat":"new","img":["https://i.postimg.cc/ryhYvBVB/1000010864.webp","https://i.postimg.cc/mrNmVq6T/Ararat.jpg"],"short_uk":"Безнасінний сорт з великими гронами та світлими ягодами","short_ru":"Бессемянный сорт с крупными гроздьями и светлыми ягодами","desc_uk":"Кишмиш Арарат (ARRA 15) — великоплідний безнасінний столовий сорт американської селекції. Середнього терміну дозрівання (125–135 днів). Грона масою 500–600 г, пухкі або середньощільні. Ягоди дуже великі для кишмишу, овально-подовжені або бочкоподібні, білого (янтарно-жовтого) кольору, масою 8–10 г. М'якоть щільна, хрустка, смак гармонійний з освіжаючим ефектом. Шкірка при їжі не відчувається. Сила росту кущів дуже велика. Потребує укриття на зиму.","desc_ru":"Кишмиш Арарат (ARRA 15) — крупноплодный бессемянный столовый сорт американской селекции. Среднего срока созревания (125–135 дней). Грозди массой 500–600 г, рыхлые или среднеплотные. Ягоды очень крупные для кишмиша, овально-удлинённые или бочкообразные, белого (янтарно-жёлтого) цвета, массой 8–10 г. Мякоть плотная, хрустящая, вкус гармоничный с освежающим эффектом. Кожица при еде не ощущается. Сила роста кустов очень большая. Требует укрытия на зиму.","specs":[["Термін:","Срок:","середньо-ранній","средне-ранний"],["Вага грона:","Вес грозди:","700–1200 г","700–1200 г"],["Колір:","Цвет:","біло-жовтий","бело-желтый"]]},
+{"id":"sherlock","name":"Кишмиш Шерлок","price":100,"cat":"new","img":["https://i.postimg.cc/ZRjHrds2/jrl1ekliqc5x2dja03mxrk5fwo0ymad4.png","https://i.postimg.cc/HsrzyjwS/fcc30bd5-08dc-4bd3-b790-0db36af86d02.jpg"],"short_uk":"Безнасінний сорт світлого типу з щільною м'якоттю","short_ru":"Бессемянный сорт светлого типа с плотной мякотью","desc_uk":"Кишмиш Шерлок — безнасінний столовий сорт середньопізнього терміну дозрівання (135–140 днів). Кущі середньорослі. Ягоди середні або великі, подовжено-овальні, масою 5–7 г (окремі до 18–20 г), жовтого кольору. М'якоть хрустка, м'ясиста, щільна, смак гармонійний з легким мускатним ароматом. Урожайність висока. Придатний для тривалого зберігання. Морозостійкість до -21°C, в суворих регіонах потребує укриття.","desc_ru":"Кишмиш Шерлок — бессемянный столовый сорт среднепозднего срока созревания (135–140 дней). Кусты среднерослые. Ягоды средние или крупные, удлинённо-овальные, массой 5–7 г (отдельные до 18–20 г), жёлтого цвета. Мякоть хрустящая, мясистая, плотная, вкус гармоничный с лёгким мускатным ароматом. Урожайность высокая. Пригоден для длительного хранения. Морозостойкость до -21°C, в суровых регионах требует укрытия.","specs":[["Термін:","Срок:","середньо-ранній","средне-ранний"],["Вага грона:","Вес грозди:","700–1200 г","700–1200 г"],["Колір:","Цвет:","світло-зелений","светло-зеленый"]]},
+{"id":"scarlotta","name":"Кишмиш Шарлотта","price":100,"cat":"new","img":["https://i.postimg.cc/mDXMZfgn/0f43c0a2-b727-47df-bb2b-8ad5b33863cf.jpg","https://i.postimg.cc/T3VDLWPq/248e5507-04d0-4b25-963d-42df09b49b05.jpg"],"short_uk":"Червоний безнасінний сорт з великими товарними гронами","short_ru":"Красный бессемянный сорт с крупными товарными гроздьями","desc_uk":"Кишмиш Шарлотта — безнасінний столовий сорт середньопізнього терміну дозрівання (135–140 днів). Кущі сильнорослі. Грона дуже великі, масою 800–1000 г. Ягоди масою 8–10 г, рожево-червоного кольору. М'якоть м'ясиста, приємної консистенції, шкірка при їжі не помітна. Смак гармонійний, хрусткий. Урожайність висока. Морозостійкість до -22°C. Стійкість до основних хвороб середня.","desc_ru":"Кишмиш Шарлотта — бессемянный столовый сорт среднепозднего срока созревания (135–140 дней). Кусты сильнорослые. Грозди очень крупные, массой 800–1000 г. Ягоды массой 8–10 г, розово-красного цвета. Мякоть мясистая, приятной консистенции, кожица при еде не заметна. Вкус гармоничный, хрустящий. Урожайность высокая. Морозостойкость до -22°C. Устойчивость к основным болезням средняя.","specs":[["Термін:","Срок:","середньо-ранній","средне-ранний"],["Вага грона:","Вес грозди:","700–1300 г","700–1300 г"],["Колір:","Цвет:","червоний","красный"]]},
+{"id":"regal","name":"Кишмиш Регал","price":100,"cat":"new","img":["https://i.postimg.cc/PfYmgxGW/bde16043-871a-48c7-9df8-b60efa837ee4.jpg","https://i.postimg.cc/L8CftgfP/654a5412-cc0c-4244-87c0-a76c493615f6.jpg"],"short_uk":"Преміальний безнасінний сорт з натуральною безнасінністю","short_ru":"Премиальный бессемянный сорт с натуральной бессемянностью","desc_uk":"Кишмиш Регал (Regal Seedless) — безнасінний столовий сорт італійської селекції. Ранньо-середнього терміну дозрівання (120–130 днів). Кущі сильнорослі. Грона великі, конічні, масою 500–700 г. Ягоди білі, подовжені, масою 6–8 г. М'якоть щільна, хрустка. Смак гармонійний, солодкий, вміст цукру 17–19%. Висока транспортабельність, може довго зберігатися. Морозостійкість до -21°C.","desc_ru":"Кишмиш Регал (Regal Seedless) — бессемянный столовый сорт итальянской селекции. Ранне-среднего срока созревания (120–130 дней). Кусты сильнорослые. Грозди крупные, конические, массой 500–700 г. Ягоды белые, удлинённые, массой 6–8 г. Мякоть плотная, хрустящая. Вкус гармоничный, сладкий, содержание сахара 17–19%. Высокая транспортабельность, может долго храниться. Морозостойкость до -21°C.","specs":[["Термін:","Срок:","ранньо-середній","ранне-средний"],["Вага грона:","Вес грозди:","500–1000 г","500–1000 г"],["Колір:","Цвет:","жовто-зелений","желто-зеленый"]]},
+{"id":"prime","name":"Кишмиш Прайм сідліс","price":200,"cat":"new","img":["https://i.postimg.cc/bvr5gnBR/91571ada-d939-4788-822b-4c43798a473b.jpg","https://i.postimg.cc/WzGYzwdN/a4b2b4cc-8959-4ac3-8ec7-448ac2ddeff3.jpg"],"short_uk":"Один з найраніших комерційних кишмішів з мускатним смаком","short_ru":"Один из самых ранних коммерческих кишмишей с мускатным вкусом","desc_uk":"Кишмиш Прайм сідліс (Prime Seedless) — безнасінний столовий сорт ізраїльської селекції (Volcani Institute). Дуже раннього терміну дозрівання (115 днів). Ягоди овальні, жовто-зеленого кольору, середньою масою 5–6 г. М'якоть м'ясисто-сочна, хрустка, з мускатним ароматом. Відзначається високою врожайністю. Морозостійкість до -26°C. Стійкий до мілдью, оїдіуму та сірої гнилі.","desc_ru":"Кишмиш Прайм сидлис (Prime Seedless) — бессемянный столовый сорт израильской селекции (Volcani Institute). Очень раннего срока созревания (115 дней). Ягоды овальные, жёлто-зелёного цвета, средней массой 5–6 г. Мякоть мясисто-сочная, хрустящая, с мускатным ароматом. Отличается высокой урожайностью. Морозостойкость до -26°C. Устойчив к милдью, оидиуму и серой гнили.","specs":[["Термін:","Срок:","дуже ранній","очень ранний"],["Вага грона:","Вес грозди:","500–800 г","500–800 г"],["Смак:","Вкус:","мускатний","мускатный"]]},
+{"id":"passionfire","name":"Кишмиш Вогонь Пристрасті (ARRA)","price":200,"cat":"new","img":["https://i.postimg.cc/g05GHmNy/Australia-Fruit-Master-Euston-Farm.png","https://i.postimg.cc/02xPftdp/Chile-Agricola-Brown1.png"],"short_uk":"Преміальний безнасінний червоний сорт — заміна Flame Seedless","short_ru":"Премиальный бессемянный красный сорт — замена Flame Seedless","desc_uk":"Кишмиш Вогонь Пристрасті (ARRA Passion Fire™, ARRA 29) — ранній безнасінний червоний сорт селекції ARRA. Ягоди великі, хрусткі, яскраво-червоного кольору (діаметр 22–24 мм). Грона середнього розміру. Дозріває одночасно з Flame Seedless і вважається його кращою заміною. Відзначається високою якістю ягід, доброю лёжкістю та транспортабельністю. Вміст цукру 19–21 Brix.","desc_ru":"Кишмиш Вогонь Страсти (ARRA Passion Fire™, ARRA 29) — ранний бессемянный красный сорт селекции ARRA. Ягоды крупные, хрустящие, ярко-красного цвета (диаметр 22–24 мм). Грозди среднего размера. Созревает одновременно с Flame Seedless и считается его лучшей заменой. Отличается высоким качеством ягод, хорошей лёжкостью и транспортабельностью. Содержание сахара 19–21 Brix.","specs":[["Термін:","Срок:","дуже ранній","очень ранний"],["Колір:","Цвет:","яскраво-червоний","ярко-красный"],["Код ARRA:","Код ARRA:","ARRA-29","ARRA-29"]]},
+{"id":"azov","name":"Кишмиш Азов","price":100,"cat":"new","img":["https://i.postimg.cc/X7TKmCqx/3ff7b123-6896-4063-991b-4aeed3661265.jpg","https://i.postimg.cc/FRs03bC4/033Kar-FD-00694-scaled.jpg"],"short_uk":"Сучасний безнасінний сорт раннього терміну","short_ru":"Современный бессемянный сорт раннего срока","desc_uk":"Кишмиш Азов — безнасінний столовий сорт раннього терміну дозрівання (15–20 серпня). Ягоди великі, овальної форми, розміром 20–26 мм, білого кольору. М'якоть хрустка, смак гармонійний. Відзначається високою врожайністю. Сила росту середньо-сильна.","desc_ru":"Кишмиш Азов — бессемянный столовый сорт раннего срока созревания (15–20 августа). Ягоды крупные, овальной формы, размером 20–26 мм, белого цвета. Мякоть хрустящая, вкус гармоничный. Отличается высокой урожайностью. Сила роста средне-сильная.","specs":[["Термін:","Срок:","ранній","ранний"],["Вага грона:","Вес грозди:","600–1000 г+","600–1000 г+"],["Колір:","Цвет:","білий","белый"]]},
+{"id":"vyshyvanka","name":"Кишмиш Вишиванка","price":400,"cat":"new","img":["https://i.postimg.cc/W18yv8ZF/8ecbff26-9418-4850-a9d7-5e2823121a5d.jpg","https://i.postimg.cc/1tn7DZjx/cf38ed13-590c-4d8b-9a5e-14b169a7f510.jpg"],"short_uk":"Яскравий червоний безнасінний сорт","short_ru":"Яркий красный бессемянный сорт","desc_uk":"Кишмиш Вишиванка (Passion Glow) — безнасінний столовий сорт середнього терміну дозрівання. Ягоди великі, округлі або злегка овальні, масою 7–10 г. М'якоть щільна, хрустка. Смак гармонійний. Рудименти насіння незначні, не відчуваються під час їжі.","desc_ru":"Кишмиш Вишиванка (Passion Glow) — бессемянный столовый сорт среднего срока созревания. Ягоды крупные, округлые или слегка овальные, массой 7–10 г. Мякоть плотная, хрустящая. Вкус гармоничный. Рудименты семян незначительные, не ощущаются при еде.","specs":[["Термін:","Срок:","ранній","ранний"],["Колір:","Цвет:","яскраво-червоний","ярко-красный"]]},
+{"id":"iryska","name":"Кишмиш Іриска","price":100,"cat":"new","img":["https://i.postimg.cc/FHbYsdFk/97zrt2wo9rc5lspgojhk5e22yeqmewmk.png","https://i.postimg.cc/sXLX05mp/156cda34-1a75-4d5d-b755-0e4e4ae180e7.jpg"],"short_uk":"Надранній український сорт з карамельними нотками","short_ru":"Сверхранний украинский сорт с карамельными нотами","desc_uk":"Кишмиш Іриска — нова перспективна гібридна форма безнасінного винограду надраннього терміну дозрівання (95–100 днів) селекції В. М. Калугіна. Ягоди масою 6–8 г. М'якоть м'ясисто-соковита, з високим вмістом цукру (понад 20–22%) та вираженим карамельним післясмаком. Шкірка тонка, при їжі майже не відчувається. Відноситься до I класу безнасінності. Стійкість до основних хвороб підвищена. Врожайність стабільна.","desc_ru":"Кишмиш Ириска — новая перспективная гибридная форма бессемянного винограда сверхраннего срока созревания (95–100 дней) селекции В. М. Калугина. Ягоды массой 6–8 г. Мякоть мясисто-сочная, с высоким содержанием сахара (свыше 20–22%) и выраженным карамельным послевкусием. Кожица тонкая, при еде почти не ощущается. Относится к I классу бессемянности. Устойчивость к основным болезням повышенная. Урожайность стабильная.","specs":[["Термін:","Срок:","надранній","сверхранний"],["Смак:","Вкус:","карамельний","карамельный"]]},
+{"id":"udachniy","name":"Кишмиш Удачний","price":100,"cat":"new","img":["https://i.postimg.cc/HxdRDNZW/e428e14f-d75d-4009-884d-0de34a3aac44.jpg","https://i.postimg.cc/ZnqQ0dzV/5701795e-6ca6-4a58-bcc4-423cee3e5417.jpg"],"short_uk":"Перспективний сорт з крупними ягодами та морозостійкістю","short_ru":"Перспективный сорт с крупными ягодами и морозостойкостью","desc_uk":"Кишмиш Удачний — безнасінний столовий сорт раннього терміну дозрівання (110–120 днів). Кущі сильнорослі. Грона великі, масою 600–800 г, циліндричної форми. Ягоди великі, овальні, темно-червоного кольору, масою 4–5 г (окремі до 8–11 г). М'якоть щільна, хрустка. Смак гармонійний, солодкий, з легким мускатним відтінком. Придатний до тривалого зберігання. Сорт зимостійкий та посухостійкий.","desc_ru":"Кишмиш Удачный — бессемянный столовый сорт раннего срока созревания (110–120 дней). Кусты сильнорослые. Грозди крупные, массой 600–800 г, цилиндрической формы. Ягоды крупные, овальные, тёмно-красного цвета, массой 4–5 г (отдельные до 8–11 г). Мякоть плотная, хрустящая. Вкус гармоничный, сладкий, с лёгким мускатным оттенком. Пригоден для длительного хранения. Сорт зимостойкий и засухоустойчивый.","specs":[["Термін:","Срок:","середньо-пізній","средне-поздний"],["Морозостійкість:","Морозостойкость:","-26°C","-26°C"]]},
+{"id":"redtaro","name":"Виноград Ред Таро","price":300,"cat":"new","img":["https://i.postimg.cc/LXvHrLTM/ba4ca06e-d4ae-4b76-8f40-bda782dbf808.jpg","https://i.postimg.cc/52vffZ3P/22c0464e-b924-45ff-b5a5-72cc8515abc8.jpg"],"short_uk":"Рідкісний червоний столовий сорт","short_ru":"Редкий красный столовый сорт","desc_uk":"Виноград Ред Таро — рідкісний столовий сорт ранньо-середнього терміну дозрівання. Ягоди великі (28–36 мм), яскраво-червоного кольору. Сорт приваблює незвичайним виглядом та високими смаковими якостями.","desc_ru":"Виноград Ред Таро — редкий столовый сорт ранне-среднего срока созревания. Ягоды крупные (28–36 мм), ярко-красного цвета. Сорт привлекает необычным видом и высокими вкусовыми качествами.","specs":[["Термін:","Срок:","ранньо-середній","ранне-средний"],["Колір:","Цвет:","яскраво-червоний","ярко-красный"]]},
+{"id":"rubyrush","name":"Кишмиш Рубі Раш","price":0,"cat":"new","img":["https://i.postimg.cc/X7tyH6qy/isolated-cherry-crush-1.webp","https://i.postimg.cc/N0k9jy4k/arra-cherry-crush-binchuan-2-1-uai-1220x900.webp"],"short_uk":"Преміальний червоний кишмиш без хімічних обробок","short_ru":"Премиальный красный кишмиш без химических обработок","desc_uk":"Кишмиш Рубі Раш (Cherry Crush) — преміальний безнасінний червоний сорт. Ягоди великі, рубіново-червоного кольору. Відзначається високими смаковими якостями та привабливим товарним виглядом.","desc_ru":"Кишмиш Руби Раш (Cherry Crush) — премиальный бессемянный красный сорт. Ягоды крупные, рубиново-красного цвета. Отличается высокими вкусовыми качествами и привлекательным товарным видом.","specs":[["Термін:","Срок:","ранній-середній","ранний-средний"],["Колір:","Цвет:","рубіново-червоний","рубиново-красный"]]},
+{"id":"starlight","name":"Кишмиш Старлайт","price":1000,"cat":"new","img":["https://i.postimg.cc/5NmwsNDW/f7e18259-c860-4c8a-8543-81506d055127.jpg","https://i.postimg.cc/0yW7qX80/starlight.jpg"],"short_uk":"Ранній червоний кишмиш — мутація від Prime Seedless","short_ru":"Ранний красный кишмиш — мутация от Prime Seedless","desc_uk":"Кишмиш Старлайт (Starlight Seedless) — преміальний безнасінний столовий сорт червоного кольору, мутація від Prime Seedless. Дуже раннього терміну дозрівання. Ягоди середнього або великого розміру, овальні, рожево-червоного кольору. М'якоть хрустка, соковита. Смак солодкий, з легким мускатним ароматом. Відзначається природним яскравим забарвленням, високою транспортабельністю та лёжкістю.","desc_ru":"Кишмиш Старлайт (Starlight Seedless) — премиальный бессемянный столовый сорт красного цвета, мутация от Prime Seedless. Очень раннего срока созревания. Ягоды среднего или крупного размера, овальные, розово-красного цвета. Мякоть хрустящая, сочная. Вкус сладкий, с лёгким мускатным ароматом. Отличается естественной яркой окраской, высокой транспортабельностью и лёжкостью.","specs":[["Термін:","Срок:","дуже ранній","очень ранний"],["Колір:","Цвет:","рожево-червоний","розово-красный"]]},
+{"id":"redcaramel","name":"Кишмиш Красная карамелька","price":0,"cat":"new","img":["https://i.postimg.cc/28q1Zjm6/a22832b5-2cff-4ba3-a24f-c06c6a08630a.jpg","https://i.postimg.cc/hGnv69mv/c0f773ac-7ed3-483b-b9c4-10de8e352207.jpg"],"short_uk":"Надранній сорт з карамельним ароматом","short_ru":"Сверхранний сорт с карамельным ароматом","desc_uk":"Кишмиш Красная карамелька — надранній безнасінний сорт винограду. Ягоди з карамельним ароматом. Відрізняється скоростиглістю та насиченим смаком.","desc_ru":"Кишмиш Красная карамелька — сверхранний бессемянный сорт винограда. Ягоды с карамельным ароматом. Отличается скороспелостью и насыщенным вкусом.","specs":[["Термін:","Срок:","надранній","сверхранний"],["Аромат:","Аромат:","карамельний","карамельный"]]},
+{"id":"itum10","name":"Кишмиш ІТУМ 10","price":1300,"cat":"new","img":["https://i.postimg.cc/50bVfg9D/6162a2d4-f76f-44a7-965c-1a0d255c6f6a.jpg","https://i.postimg.cc/vHkw4bHW/ee69528a-6c1b-4ade-9f05-cad77d366684.jpg"],"short_uk":"Сучасний безнасінний сорт з іспанської серії ITUM","short_ru":"Современный бессемянный сорт из испанской серии ITUM","desc_uk":"Кишмиш ІТУМ 10 (ITUM 10) — столовий безнасінний сорт іспанської селекції. Середньораннього терміну дозрівання. Кущі сильнорослі. Ягоди великі (6–9 г), червоного кольору. Врожайність висока. Морозостійкість до -23°C.","desc_ru":"Кишмиш ИТУМ 10 (ITUM 10) — столовый бессемянный сорт испанской селекции. Среднераннего срока созревания. Кусты сильнорослые. Ягоды крупные (6–9 г), красного цвета. Урожайность высокая. Морозостойкость до -23°C.","specs":[["Термін:","Срок:","середній-пізній","средний-поздний"],["Серія:","Серия:","ITUM","ITUM"]]},
+{"id":"avatar","name":"Кишмиш Аватар (Sweet Sapphire)","price":100,"cat":"new","img":["https://i.postimg.cc/8chSBv0T/46ac5108-1695-4a90-9362-be69ef872daa.jpg","https://i.postimg.cc/c4BWvQ3R/ifg-six1-9c90cde9abe9c90e52e8dddc46abd6c5.jpg"],"short_uk":"Екзотичний сорт з унікальною подовженою формою ягід","short_ru":"Экзотический сорт с уникальной удлиненной формой ягод","desc_uk":"Кишмиш Аватар (Sweet Sapphire, Moon Drops) — безнасінний столовий сорт американської селекції (IFG). Ранньо-середнього терміну дозрівання. Ягоди сильно подовжені, трубчасті, темно-синього або майже чорного кольору, з характерною ямочкою на кінці. М'якоть щільна, хрустка. Смак солодкий. Грона великі, циліндричні, масою близько 800 г. Сорт відзначається екзотичним виглядом та високою товарністю.","desc_ru":"Кишмиш Аватар (Sweet Sapphire, Moon Drops) — бессемянный столовый сорт американской селекции (IFG). Ранне-среднего срока созревания. Ягоды сильно удлинённые, трубчатые, тёмно-синего или почти чёрного цвета, с характерной ямкой на конце. Мякоть плотная, хрустящая. Вкус сладкий. Грозди крупные, цилиндрические, массой около 800 г. Сорт отличается экзотическим видом и высокой товарностью.","specs":[["Термін:","Срок:","ранньо-середній","ранне-средний"],["Розмір:","Размер:","35–50 мм","35–50 мм"],["Колір:","Цвет:","темно-синій","темно-синий"]]},
+{"id":"chornobaivka","name":"Кишмиш Чорнобаївка","price":200,"cat":"new","img":["https://i.postimg.cc/Y0Mqy0tv/youtu-be-nlf-Ub0j7EWI.jpg"],"short_uk":"Безнасінний сорт з великими гронами","short_ru":"Бессемянный сорт с крупными гроздьями","desc_uk":"Кишмиш Чорнобаївка — перспективний безнасінний столовий сорт ранньо-середнього терміну дозрівання. Ягоди великі (близько 8 г, 25 мм завдовжки), широкоеліпсної форми, темного кольору. Грона середнього розміру (680–750 г), пухкі. М'якоть м'ясиста, смак гармонійний. Відзначається високою врожайністю, стійкістю до розтріскування та доброю транспортабельністю.","desc_ru":"Кишмиш Чорнобаевка — перспективный бессемянный столовый сорт ранне-среднего срока созревания. Ягоды крупные (около 8 г, 25 мм в длину), широкоэллипсной формы, тёмного цвета. Грозди среднего размера (680–750 г), рыхлые. Мякоть мясистая, вкус гармоничный. Отличается высокой урожайностью, устойчивостью к растрескиванию и хорошей транспортабельностью.","specs":[["Термін:","Срок:","ранній","ранний"],["Колір:","Цвет:","темно-синій","темно-синий"]]},
+{"id":"azak","name":"Кишмиш Азак","price":450,"cat":"new","img":["https://i.postimg.cc/wvFxKvSp/vynohrad-kysh-mysh-tsymus-duzhe-ranniy-zhovtyy.jpg"],"short_uk":"Ранній білий кишмиш з хрусткою соковитістю","short_ru":"Ранний белый кишмиш с хрустящей сочностью","desc_uk":"Кишмиш Азак — безнасінний столовий сорт надраннього терміну дозрівання. Ягоди середні, масою 3–4 г, округлі або слабоовальні, янтарно-білого кольору. М'якоть м'ясисто-сочна, шкірка середньої товщини. Смак гармонійний. Відзначається високою продуктивністю. Морозостійкість середня.","desc_ru":"Кишмиш Азак — бессемянный столовый сорт сверхраннего срока созревания. Ягоды средние, массой 3–4 г, округлые или слабоовальные, янтарно-белого цвета. Мякоть мясисто-сочная, кожица средней толщины. Вкус гармоничный. Отличается высокой продуктивностью. Морозостойкость средняя.","specs":[["Термін:","Срок:","дуже ранній","очень ранний"],["Колір:","Цвет:","янтарно-білий","янтарно-белый"]]},
+{"id":"autumnking","name":"Autumn King (Ленд Крузер)","price":250,"cat":"","img":["https://i.postimg.cc/HxsTQKzJ/autumn-king2-dbd2a2f5d5c92b152cb7ebe1b5b464f8.jpg"],"short_uk":"Пізній безнасінний сорт американської селекції","short_ru":"Поздний бессемянный сорт американской селекции","desc_uk":"Autumn King (Ленд Крузер) — пізній безнасінний столовий сорт американської селекції. Ягоди дуже великі (23×31 мм), овальні, світло-зеленого кольору. М'якоть щільна, смак нейтрально-солодкий. Грона середньої щільності. Відзначається надзвичайно тривалим зберіганням (до грудня) та високою транспортабельністю. Дозріває приблизно через 8 тижнів після Thompson Seedless.","desc_ru":"Autumn King (Ленд Крузер) — поздний бессемянный столовый сорт американской селекции. Ягоды очень крупные (23×31 мм), овальные, светло-зелёного цвета. Мякоть плотная, вкус нейтрально-сладкий. Грозди средней плотности. Отличается чрезвычайно длительным хранением (до декабря) и высокой транспортабельностью. Созревает примерно через 8 недель после Thompson Seedless.","specs":[["Термін:","Срок:","пізній","поздний"],["Походження:","Происхождение:","США","США"]]},
+{"id":"tatami","name":"Татамі","price":450,"cat":"new","img":["https://i.postimg.cc/DwKRBHTW/fe62c7e6-30d3-427a-b0cf-bdf00b5aa7e9.jpg"],"short_uk":"Унікальний преміальний сорт з японським шармом","short_ru":"Уникальный премиальный сорт с японским шармом","desc_uk":"Татамі — безнасінний столовий сорт надраннього терміну дозрівання. Ягоди великі (7–9 г), червоного кольору. М'якоть щільна, смак мускатний. Сила росту велика. Морозостійкість до -26°C. Відзначається стабільністю яскраво-червоного забарвлення, яке не темніє при перезріванні.","desc_ru":"Татами — бессемянный столовый сорт сверхраннего срока созревания. Ягоды крупные (7–9 г), красного цвета. Мякоть плотная, вкус мускатный. Сила роста большая. Морозостойкость до -26°C. Отличается стабильностью ярко-красной окраски, которая не темнеет при перезревании.","specs":[["Термін:","Срок:","середній-пізній","средний-поздний"],["Статус:","Статус:","колекційний","коллекционный"]]},
+{"id":"redking","name":"Ред Кінг","price":400,"cat":"","img":["https://i.postimg.cc/4xPPTFrP/1b8006.jpg","https://i.postimg.cc/NjDDwPWJ/31c7e022-0426-4851-bd65-3abf09eb5176.jpg"],"short_uk":"Королівський червоний хрусткий гігант","short_ru":"Королевский красный хрустящий гигант","desc_uk":"Ред Кінг (Red King) — столовий безнасінний сорт зарубіжної селекції. Середнього терміну дозрівання. Кущі сильнорослі. Грона масою 600–900 г. Ягоди великі (16–18 г), незвичайної форми, яскраво-червоного кольору. М'якоть щільна, хрустка. Смак гармонійний. Врожайність висока. Морозостійкість до -23°C.","desc_ru":"Ред Кинг (Red King) — столовый бессемянный сорт зарубежной селекции. Среднего срока созревания. Кусты сильнорослые. Грозди массой 600–900 г. Ягоды крупные (16–18 г), необычной формы, ярко-красного цвета. Мякоть плотная, хрустящая. Вкус гармоничный. Урожайность высокая. Морозостойкость до -23°C.","specs":[["Термін:","Срок:","середній-пізній","средний-поздний"],["Вага ягоди:","Вес ягоды:","12–16 г","12–16 г"]]},
+{"id":"mango","name":"Кишмиш Манго","price":600,"cat":"new","img":["https://i.postimg.cc/W3Rb2jqv/2a396575-fe5a-4d48-b540-55be6334824b.jpg","https://i.postimg.cc/L5291TVG/3cb9b800-384a-4cac-a927-2c0132b87eb4.jpg"],"short_uk":"Екзотичний виноград з ароматом тропічного манго","short_ru":"Экзотический виноград с ароматом тропического манго","desc_uk":"Кишмиш Манго — безнасінний столовий сорт середнього терміну дозрівання. Ягоди з вираженим ароматом тропічного манго. Сорт відзначається оригінальним смаком та високою товарністю.","desc_ru":"Кишмиш Манго — бессемянный столовый сорт среднего срока созревания. Ягоды с выраженным ароматом тропического манго. Сорт отличается оригинальным вкусом и высокой товарностью.","specs":[["Термін:","Срок:","середній","средний"],["Аромат:","Аромат:","манго","манго"]]},
+{"id":"grape-dream","name":"Грейп Дрім","price":450,"cat":"new","img":["https://i.postimg.cc/rwd8WvMg/26c6a20e-8063-4d68-985f-cb7c223b54cc.jpg","https://i.postimg.cc/vBvMbyt8/34ca961b-c097-42ac-b058-c86a097ebb5b.jpg"],"short_uk":"Мрія про ідеальний кишмиш з карамельними нотками","short_ru":"Мечта об идеальном кишмише с карамельными нотками","desc_uk":"Грейп Дрім — безнасінний столовий сорт середнього терміну дозрівання. Ягоди з карамельними нотками у смаку. Відзначається гармонійним смаком та високою врожайністю.","desc_ru":"Грейп Дрим — бессемянный столовый сорт среднего срока созревания. Ягоды с карамельными нотками во вкусе. Отличается гармоничным вкусом и высокой урожайностью.","specs":[["Термін:","Срок:","середній","средний"],["Смак:","Вкус:","карамельний","карамельный"]]},
+{"id":"podjaka","name":"Кишмиш Подяка Полякам","price":650,"cat":"new","img":["https://i.postimg.cc/rwW5jZJL/666080af-e400-4f89-ab53-5bea1f5936ce.jpg","https://i.postimg.cc/8zhrMJ1m/dd9a44b8-c0dc-4485-bc57-b0e0d7a9b3d3.jpg"],"short_uk":"Перспективний сорт з великими соковитими ягодами","short_ru":"Перспективный сорт с крупными сочными ягодами","desc_uk":"Кишмиш Подяка Полякам (ARRA 13) — новий безнасінний столовий сорт ранньо-середнього терміну дозрівання. Грона масою 600–900 г. Ягоди великі (10–16 г), овальні або злегка подовжені, темно-червоного кольору з глянцевим блиском. М'якоть м'ясиста, хрустка. Смак солодкий, гармонійний, з медовими нотками. Врожайність висока. Морозостійкість до -21°C, потребує укриття на зиму.","desc_ru":"Кишмиш Благодарность Полякам (ARRA 13) — новый бессемянный столовый сорт ранне-среднего срока созревания. Грозди массой 600–900 г. Ягоды крупные (10–16 г), овальные или слегка удлинённые, тёмно-красного цвета с глянцевым блеском. Мякоть мясистая, хрустящая. Вкус сладкий, гармоничный, с медовыми нотками. Урожайность высокая. Морозостойкость до -21°C, требует укрытия на зиму.","specs":[["Термін:","Срок:","ранньо-середній","ранне-средний"],["Колір:","Цвет:","насичено-червоний","насыщенно-красный"]]},
+{"id":"pandora","name":"Кишмиш Пандора (Adora)","price":400,"cat":"new","img":["https://i.postimg.cc/HsW5TTXM/adora-uvas-moyca.jpg","https://i.postimg.cc/RVCfvvK7/image.jpg"],"short_uk":"Король пізніх чорних кишмишів з велетенськими ягодами","short_ru":"Король поздних черных кишмишей с гигантскими ягодами","desc_uk":"Кишмиш Пандора (Adora Seedless) — один з найбільших сортів кишмишу у світі. Середньопізнього терміну дозрівання. Ягоди чорного кольору, діаметром до 25 мм. М'якоть м'ясиста, смак насичений, гармонійний. Відзначається високою врожайністю та відмінною транспортабельністю.","desc_ru":"Кишмиш Пандора (Adora Seedless) — один из самых крупных сортов кишмиша в мире. Среднепозднего срока созревания. Ягоды чёрного цвета, диаметром до 25 мм. Мякоть мясистая, вкус насыщенный, гармоничный. Отличается высокой урожайностью и отличной транспортабельностью.","specs":[["Термін:","Срок:","пізній","поздний"],["Колір:","Цвет:","фіолетово-чорний","фиолетово-черный"]]},
+{"id":"kivin","name":"Кишмиш Ківін","price":450,"cat":"new","img":["https://i.postimg.cc/63N739Jy/b477a90a-1324-47a8-8b98-a734af057be0.jpg","https://i.postimg.cc/GtghkRN2/Bez-nazvania.jpg"],"short_uk":"Рання біла перлина російської селекції","short_ru":"Ранняя белая жемчужина российской селекции","desc_uk":"Кишмиш Ківін (Kivin Seedless) — безнасінний столовий сорт раннього терміну дозрівання (селекція Новочеркаського інституту). Ягоди білі, овальні, масою 5–7 г. М'якоть м'ясисто-сочна. Смак гармонійний з фруктово-ягідним ароматом, що нагадує ківі. Сила росту велика. Морозостійкість до -26°C.","desc_ru":"Кишмиш Кивин (Kivin Seedless) — бессемянный столовый сорт раннего срока созревания (селекция Новочеркасского института). Ягоды белые, овальные, массой 5–7 г. Мякоть мясисто-сочная. Вкус гармоничный с фруктово-ягодным ароматом, напоминающим киви. Сила роста большая. Морозостойкость до -26°C.","specs":[["Термін:","Срок:","дуже ранній","очень ранний"],["Колір:","Цвет:","біло-жовтий","бело-желтый"]]},
+{"id":"celebration","name":"Кишмиш Світ Селебрейшен","price":800,"cat":"new","img":["https://i.postimg.cc/5t8BpKbk/d3bc1a75-9e17-4402-a771-cbdc026f6027.jpg","https://i.postimg.cc/2SNhZnB9/Sweet-Celebration.webp"],"short_uk":"Преміальний червоний кишмиш з яскравими великими ягодами","short_ru":"Премиальный красный кишмиш с яркими крупными ягодами","desc_uk":"Кишмиш Світ Селебрейшен (Sweet Celebration™, IFG 68-175) — безнасінний столовий сорт середнього терміну дозрівання. Ягоди овальні, хрусткі, рожево-червоного кольору, діаметром 21–23 мм. М'якоть щільна. Смак інтенсивний фруктовий, солодкий. Врожайність висока. Оптимальний вміст цукру 18–21 Brix.","desc_ru":"Кишмиш Свит Селебрейшен (Sweet Celebration™, IFG 68-175) — бессемянный столовый сорт среднего срока созревания. Ягоды овальные, хрустящие, розово-красного цвета, диаметром 21–23 мм. Мякоть плотная. Вкус интенсивный фруктовый, сладкий. Урожайность высокая. Оптимальное содержание сахара 18–21 Brix.","specs":[["Термін:","Срок:","середній-пізній","средний-поздний"],["Колір:","Цвет:","рожево-червоний","розово-красный"]]},
+{"id":"compassion","name":"Кишмиш Компешен","price":950,"cat":"new","img":["https://i.postimg.cc/yxR3YkWY/a60e2b97-8e06-4051-9712-14d36a89da6a.jpg","https://i.postimg.cc/k40DZqwr/f524cdef-87ee-4ca8-8c2c-8e999c29e1ae.jpg"],"short_uk":"Білий кишмиш з унікальним мускатним смаком","short_ru":"Белый кишмиш с уникальным мускатным вкусом","desc_uk":"Кишмиш Компешен (Compassion Seedless) — безнасінний столовий сорт ранньо-середнього терміну дозрівання. Ягоди білі, масою 4–6 г. М'якоть хрустка. Смак з легким мускатом та фруктовими нотками. Сила росту середньо-сильна. Морозостійкість до -25°C.","desc_ru":"Кишмиш Компешен (Compassion Seedless) — бессемянный столовый сорт ранне-среднего срока созревания. Ягоды белые, массой 4–6 г. Мякоть хрустящая. Вкус с лёгким мускатом и фруктовыми нотками. Сила роста средне-сильная. Морозостойкость до -25°C.","specs":[["Термін:","Срок:","середній","средний"],["Смак:","Вкус:","мускатний","мускатный"]]},
+{"id":"autumnpearl","name":"Кишмиш Отем Перл","price":700,"cat":"new","img":["https://i.postimg.cc/PxzBGMQs/5214a390-1bae-4d65-9ea2-7ed5415909ae.jpg","https://i.postimg.cc/Tw9HN3T3/x-Autumn-pearl2-jpg-pagespeed-ic-KUUVWB4k-Tz.webp"],"short_uk":"Ізраїльський сорт з округлими великими ягодами","short_ru":"Израильский сорт с округлыми крупными ягодами","desc_uk":"Кишмиш Отем Перл (Autumn Pearl, Varo 203) — безнасінний столовий сорт середньо-пізнього терміну дозрівання. Грона масою 700–1000 г. Ягоди великі (7–9 г), округлі, яскраво-червоного кольору. М'якоть хрустка. Смак гармонійний. Вміст цукру близько 18 Brix і вище. Відзначається гарним забарвленням та лёжкістю.","desc_ru":"Кишмиш Отем Перл (Autumn Pearl, Varo 203) — бессемянный столовый сорт средне-позднего срока созревания. Грозди массой 700–1000 г. Ягоды крупные (7–9 г), округлые, ярко-красного цвета. Мякоть хрустящая. Вкус гармоничный. Содержание сахара около 18 Brix и выше. Отличается хорошей окраской и лёжкостью.","specs":[["Термін:","Срок:","середньо-пізній","средне-поздний"],["Колір:","Цвет:","рожево-червоний","розово-красный"]]},
+{"id":"pristine","name":"Кишмиш Прістін","price":300,"cat":"new","img":["https://i.postimg.cc/05t9b879/1fd4a9fe-1cf2-4b84-9a11-d30f706c02f3.jpg","https://i.postimg.cc/T2yWdHWB/bunch-lightgreen-grapes-glistening-water-260nw-2680348265.webp"],"short_uk":"Ідеальний хрусткий зелений преміум-кішмиш","short_ru":"Идеальный хрустящий зеленый премиум-кишмиш","desc_uk":"Кишмиш Прістін (Pristine™) — пізній безнасінний столовий сорт. Ягоди великі, білі, хрусткі. Смак починається з солодкої ванільної нотки і завершується освіжаючим яблучним післясмаком. Відзначається надзвичайно тривалим терміном зберігання та високою щільністю ягід.","desc_ru":"Кишмиш Пристин (Pristine™) — поздний бессемянный столовый сорт. Ягоды крупные, белые, хрустящие. Вкус начинается со сладкой ванильной нотки и завершается освежающим яблочным послевкусием. Отличается чрезвычайно длительным сроком хранения и высокой плотностью ягод.","specs":[["Термін:","Срок:","пізній","поздний"],["Колір:","Цвет:","світло-зелений","светло-зеленый"]]},
+{"id":"duchesse","name":"Кишмиш Дюшес","price":300,"cat":"new","img":["https://i.postimg.cc/Dzg1GJ2q/c57a795a-70cc-4966-a5c9-83d5c0ffab6b.jpg","https://i.postimg.cc/Bn5FWL13/f99d4546-ce3b-47d4-b0e6-cc8c73ef1228.jpg"],"short_uk":"Королівський білий кишмиш з мускатним шармом","short_ru":"Королевский белый кишмиш с мускатным шармом","desc_uk":"Кишмиш Дюшес — безнасінний столовий сорт середньо-пізнього терміну дозрівання. Ягоди великі (8–10 г), жовтого кольору з легким янтарним відтінком, каплеподібної форми. М'якоть хрустка. Смак дуже гармонійний. Сила росту куща сильноросла.","desc_ru":"Кишмиш Дюшес — бессемянный столовый сорт средне-позднего срока созревания. Ягоды крупные (8–10 г), жёлтого цвета с лёгким янтарным оттенком, каплевидной формы. Мякоть хрустящая. Вкус очень гармоничный. Сила роста куста сильнорослая.","specs":[["Термін:","Срок:","середньо-ранній","средне-ранний"],["Смак:","Вкус:","мускатний","мускатный"]]},
+{"id":"sweetglobe","name":"Кишмиш Солодкий Світ","price":300,"cat":"new","img":["https://i.postimg.cc/sxRB03Dd/0ed26194-c389-4bc2-ab23-d0e4ddeedbd6.jpg","https://i.postimg.cc/CMjnnnmz/IFG-10-Sweet-Globe.jpg"],"short_uk":"Преміальний хрусткий зелений кишмиш з відмінним зберіганням","short_ru":"Премиальный хрустящий зеленый кишмиш с отличным хранением","desc_uk":"Кишмиш Солодкий Світ (Sweet Globe™, IFG Ten) — елітний безнасінний столовий сорт американської селекції (IFG). Середньо-пізнього терміну дозрівання. Ягоди великі (18–24 мм), округлі або злегка овальні, світло-зеленого кольору з тонкою шкіркою. М'якоть надзвичайно хрустка, соковита. Смак медово-солодкий, з низькою кислотністю. Відзначається відмінною лёжкістю та транспортабельністю.","desc_ru":"Кишмиш Сладкий Свет (Sweet Globe™, IFG Ten) — элитный бессемянный столовый сорт американской селекции (IFG). Средне-позднего срока созревания. Ягоды крупные (18–24 мм), округлые или слегка овальные, светло-зелёного цвета с тонкой кожицей. Мякоть чрезвычайно хрустящая, сочная. Вкус медово-сладкий, с низкой кислотностью. Отличается отличной лёжкостью и транспортабельностью.","specs":[["Термін:","Срок:","середній","средний"],["Колір:","Цвет:","світло-зелений","светло-зеленый"]]},
+{"id":"timco","name":"Кишмиш Тімко","price":100,"cat":"new","img":["https://i.postimg.cc/HsqNZKbz/8c5f9feb-cc4d-4c7e-9dfe-e9cb80cb53dc.jpg","https://i.postimg.cc/FKZnKHwh/58A1225-scaled-1-1024x683.jpg"],"short_uk":"Король пізніх червоних гігантів","short_ru":"Король поздних красных гигантов","desc_uk":"Кишмиш Тімко (Timco™, Sheegene 13) — безнасінний столовий сорт середньо-пізнього терміну дозрівання. Ягоди дуже великі (20–26+ мм), рожевого або червоного кольору, хрусткі. Смак солодкий, фруктовий. Врожайність висока. Відзначається доброю лёжкістю (до 6 тижнів).","desc_ru":"Кишмиш Тимко (Timco™, Sheegene 13) — бессемянный столовый сорт средне-позднего срока созревания. Ягоды очень крупные (20–26+ мм), розового или красного цвета, хрустящие. Вкус сладкий, фруктовый. Урожайность высокая. Отличается хорошей лёжкостью (до 6 недель).","specs":[["Термін:","Срок:","середньо-пізній","средне-поздний"],["Колір:","Цвет:","рожево-червоний","розово-красный"]]},
+{"id":"nirvana","name":"Кишмиш Нірвана","price":300,"cat":"new","img":["https://i.postimg.cc/pdWMC4ts/6d17b368-b2d3-483f-95d3-4914b67b6ca3.jpg","https://i.postimg.cc/14hLqYHK/selkuncik2.jpg"],"short_uk":"Елітний безнасінний сорт з морозостійкістю","short_ru":"Элитный бессемянный сорт с морозостойкостью","desc_uk":"Кишмиш Нірвана — безнасінний столовий сорт середньораннього терміну дозрівання (американська селекція). М'якоть хрустка, м'ясиста, з приємним ароматом. Морозостійкість до -23°C.","desc_ru":"Кишмиш Нирвана — бессемянный столовый сорт среднераннего срока созревания (американская селекция). Мякоть хрустящая, мясистая, с приятным ароматом. Морозостойкость до -23°C.","specs":[["Термін:","Срок:","середній","средний"],["Морозостійкість:","Морозостойкость:","-23°C","-23°C"]]},
+{"id":"arrasugardrop","name":"кишмиш Джавелін","price":350,"cat":"","img":["https://i.postimg.cc/g0PNfzvN/Arra-Sugar-Drop-Egypt.jpg","https://i.postimg.cc/pdYqvwZQ/Foto-04-1024x940.jpg"],"short_uk":"Преміальний білий безнасінний виноград","short_ru":"Премиальный белый бессемянный виноград","desc_uk":"Кишмиш Джавелін (ARRA Sugar Drop™, ARRA 30) — дуже ранній безнасінний столовий сорт американської селекції ARRA. Ягоди великі (22×35 мм), подовжені, кремового або світло-жовтого кольору, з тонкою шкіркою. М'якоть дуже щільна, хрустка. Смак чисто солодкий, з фруктовими та тропічними нотками. Відзначається високою врожайністю та транспортабельністю.","desc_ru":"Кишмиш Джавелин (ARRA Sugar Drop™, ARRA 30) — очень ранний бессемянный столовый сорт американской селекции ARRA. Ягоды крупные (22×35 мм), удлинённые, кремового или светло-жёлтого цвета, с тонкой кожицей. Мякоть очень плотная, хрустящая. Вкус чисто сладкий, с фруктовыми и тропическими нотками. Отличается высокой урожайностью и транспортабельностью.","specs":[["Термін:","Срок:","дуже ранній","очень ранний"],["Код:","Код:","ARRA 30","ARRA 30"]]},
+{"id":"titan","name":"Кишмиш Титан","price":350,"cat":"new","img":["https://i.postimg.cc/9XKJLxkt/4dc82cff-d9d6-4802-b87c-ea20af51b0f7.jpg","https://i.postimg.cc/mgNj2TrZ/5e4f2a89-428e-4e2f-894b-3bac63898dcf.jpg"],"short_uk":"Справжній титан серед безнасінних гігантів","short_ru":"Настоящий титан среди бессемянных гигантов","desc_uk":"Кишмиш Титан (Titan Seedless) — безнасінний столовий сорт американської селекції. Середнього терміну дозрівання. Грона масою 700–1200 г. Ягоди дуже великі (14–18 г), білого кольору. М'якоть дуже хрустка, щільна. Смак гармонійний, сортовий, у фазі повного достигання — з легким мускатом. Врожайність висока.","desc_ru":"Кишмиш Титан (Titan Seedless) — бессемянный столовый сорт американской селекции. Среднего срока созревания. Грозди массой 700–1200 г. Ягоды очень крупные (14–18 г), белого цвета. Мякоть очень хрустящая, плотная. Вкус гармоничный, сортовой, в фазе полного созревания — с лёгким мускатом. Урожайность высокая.","specs":[["Термін:","Срок:","середньоранній","среднеранний"],["Вага ягоди:","Вес ягоды:","14–18 г","14–18 г"]]},
+{"id":"carlita","name":"Кишмиш Карліта","price":300,"cat":"new","img":["https://i.postimg.cc/DfRdMKGF/carlita2-a61422a450ea2184ddb55a2b5cd0e30d.jpg"],"short_uk":"Інноваційний безнасінний сорт з яскраво-червоними ягодами","short_ru":"Инновационный бессемянный сорт с ярко-красными ягодами","desc_uk":"Кишмиш Карліта (Carlita™, Sheegene 25) — безнасінний столовий сорт середньо-пізнього терміну дозрівання. Ягоди дуже великі (20–25 мм), унікальної форми, яскраво-червоного кольору. М'якоть хрустка. Смак солодкий, нейтральний, з фруктовими нотками. Грона великі, пухкі. Врожайність висока. Сорт є альтернативою Crimson Seedless.","desc_ru":"Кишмиш Карлита (Carlita™, Sheegene 25) — бессемянный столовый сорт средне-позднего срока созревания. Ягоды очень крупные (20–25 мм), уникальной формы, ярко-красного цвета. Мякоть хрустящая. Вкус сладкий, нейтральный, с фруктовыми нотками. Грозди крупные, рыхлые. Урожайность высокая. Сорт является альтернативой Crimson Seedless.","specs":[["Вага ягоди:","Вес ягоды:","7–12 г","7–12 г"],["Колір:","Цвет:","яскраво-червоний","ярко-красный"]]}
+];
+</script>
+
+<script>
+(function(){
+'use strict';
+
+window.addEventListener('scroll', function(){
+  var nav = document.getElementById('nav');
+  if (nav) nav.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+var storage = {
+  get: function(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
+  set: function(k, v){ try { localStorage.setItem(k, v); } catch(e){} }
+};
+
+var PRODUCTS = window.PRODUCTS || [];
+if (!PRODUCTS.length) {
+  document.body.innerHTML = '<div style="padding:40px;text-align:center;font-family:Arial"><h2 style="color:red">Товари не завантажено</h2></div>';
+  return;
+}
+
+var currentLanguage = storage.get('grapeLanguage') || 'uk';
+var currentSearch = '';
+var cart = [];
+try { cart = JSON.parse(storage.get('grapeCart') || '[]'); } catch(e){ cart = []; }
+cart = cart.filter(function(it){ return it && PRODUCTS.some(function(p){ return p.id === it.id; }); });
+var PHONE = '+380683672422';
+var VIBER_URL = 'viber://chat?number=' + encodeURIComponent(PHONE);
+
+function saveCart(){ storage.set('grapeCart', JSON.stringify(cart)); }
+function fmt(n){ return n.toLocaleString('uk-UA'); }
+function esc(s){ return String(s || '').replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function T(uk, ru){ return currentLanguage === 'uk' ? uk : ru; }
+
+function applyLanguageToStatic(){
+  document.querySelectorAll('.lang').forEach(function(el){
+    var t = el.getAttribute('data-' + currentLanguage);
+    if (t) el.textContent = t;
+  });
+  var inp = document.getElementById('search-input');
+  if (inp) inp.placeholder = T('Пошук за назвою або описом...', 'Поиск по названию или описанию...');
+}
+
+var fTerm = '', fColor = '';
+var TERM_OPTS = [['early','Надранні','Сверхранние'],['ranny','Ранні','Ранние'],['mid','Середні','Средние'],['late','Пізні','Поздние']];
+var COLOR_OPTS = [['red','Червоні','Красные'],['dark','Темні','Тёмные'],['light','Світлі','Светлые']];
+
+function specValue(p, prefix){
+  var s = (p.specs || []).find(function(x){ return (x[0] || '').indexOf(prefix) === 0; });
+  return s ? String(s[2] || '').toLowerCase() : '';
+}
+function termGroup(p){
+  var v = specValue(p, 'Термін');
+  if (!v) return '';
+  if (/надранн|дуже ранн/.test(v)) return 'early';
+  if (v.indexOf('пізн') > -1) return 'late';
+  if (v.indexOf('ранн') > -1) return 'ranny';
+  if (v.indexOf('середн') > -1) return 'mid';
+  return '';
+}
+function colorGroup(p){
+  var v = specValue(p, 'Колір');
+  if (!v) return '';
+  if (/червон|рожев|рубін/.test(v)) return 'red';
+  if (/чорн|синій|фіолет/.test(v)) return 'dark';
+  return 'light';
+}
+
+function filterProducts(){
+  var q = (currentSearch || '').toLowerCase().trim();
+  return PRODUCTS.filter(function(p){
+    if (fTerm && termGroup(p) !== fTerm) return false;
+    if (fColor && colorGroup(p) !== fColor) return false;
+    if (!q) return true;
+    var specs = (p.specs || []).map(function(s){ return (s[2] || '') + ' ' + (s[3] || ''); }).join(' ');
+    var text = [p.name || '', p.short_uk || '', p.short_ru || '', p.desc_uk || '', p.desc_ru || '', specs].join(' ').toLowerCase();
+    return text.indexOf(q) !== -1;
+  });
+}
+
+function renderFilters(){
+  var box = document.getElementById('filters');
+  if (!box) return;
+  if (PRODUCTS.length < 4) { box.innerHTML = ''; return; }
+  function row(title, kind, opts, cur){
+    return '<div class="filter-row"><span class="filter-title">' + title + '</span>' +
+      '<button class="chip' + (!cur ? ' on' : '') + '" onclick="APP.setFilter(\'' + kind + '\',\'\')">' + T('Усі', 'Все') + '</button>' +
+      opts.map(function(o){
+        return '<button class="chip' + (cur === o[0] ? ' on' : '') + '" onclick="APP.setFilter(\'' + kind + '\',\'' + o[0] + '\')">' + (currentLanguage === 'uk' ? o[1] : o[2]) + '</button>';
+      }).join('') + '</div>';
+  }
+  box.innerHTML = row(T('Термін:', 'Срок:'), 'term', TERM_OPTS, fTerm) + row(T('Колір:', 'Цвет:'), 'color', COLOR_OPTS, fColor);
+}
+
+function setFilter(kind, val){
+  if (kind === 'term') fTerm = val; else fColor = val;
+  renderProducts();
+}
+
+function renderProducts(){
+  var c = document.getElementById('products-container');
+  if (!c) return;
+  renderFilters();
+  var list = filterProducts();
+  var countEl = document.getElementById('search-count');
+  if (!list.length) {
+    c.innerHTML = '<div class="empty-results"><i class="fas fa-search"></i><p>' + T('Нічого не знайдено', 'Ничего не найдено') + '</p></div>';
+    if (countEl) countEl.textContent = '';
+    return;
+  }
+  c.innerHTML = list.map(renderCard).join('');
+  if (countEl) {
+    if (currentSearch || fTerm || fColor) countEl.textContent = T('Знайдено: ', 'Найдено: ') + list.length + T(' із ', ' из ') + PRODUCTS.length;
+    else countEl.textContent = T('Всього сортів: ', 'Всего сортов: ') + PRODUCTS.length;
+  }
+}
+
+var kinds = {};
+function unitPrice(p, t){ return t === 's' ? (p.sapling || 0) : (p.price || 0); }
+function kindName(t){ return t === 's' ? T('саджанець', 'саженец') : T('чубук', 'черенок'); }
+function setKind(id, k){
+  kinds[id] = k;
+  var g = document.querySelector('[data-gallery-id="' + id + '"]');
+  var card = g && g.closest('.product');
+  if (!card) return;
+  card.setAttribute('data-t', k);
+  card.querySelectorAll('.kind-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-k') === k); });
+}
+
+function renderCard(p){
+  var imgs = (p.img || []).map(function(src, i){
+    return '<img src="' + src + '" alt="' + esc(p.name) + '" class="' + (i === 0 ? 'active' : '') + '" loading="lazy" onerror="this.style.display=\'none\'">';
+  }).join('');
+  var dots = (p.img || []).length > 1 ? '<div class="gallery-controls">' + p.img.map(function(_, i){
+    return '<button class="gallery-btn ' + (i === 0 ? 'active' : '') + '" aria-label="Фото ' + (i + 1) + '" onclick="APP.changePhoto(\'' + p.id + '\',' + i + ')"></button>';
+  }).join('') + '</div>' : '';
+  var badge = p.cat === 'new' ? '<span class="badge-float">NEW</span>' : '';
+  var stockBadge = p.stock === 'order' ? '<span class="badge-stock order">' + T('Під замовлення', 'Под заказ') + '</span>' :
+    (p.stock === 'out' ? '<span class="badge-stock out">' + T('Немає в наявності', 'Нет в наличии') + '</span>' : '');
+  var t = kinds[p.id] || 'c';
+  var kindBar = '<div class="kind">' +
+    '<button class="kind-btn' + (t === 'c' ? ' on' : '') + '" data-k="c" onclick="APP.setKind(\'' + p.id + '\',\'c\')">' + T('Чубук', 'Черенок') + '</button>' +
+    '<button class="kind-btn' + (t === 's' ? ' on' : '') + '" data-k="s" onclick="APP.setKind(\'' + p.id + '\',\'s\')">' + T('Саджанець', 'Саженец') + '</button></div>';
+  function priceFor(k){
+    var v = unitPrice(p, k);
+    return '<span class="pk pk-' + k + '">' + (v > 0 ? fmt(v) + ' ₴<small>' + T('за 1 ', 'за 1 ') + kindName(k) + '</small>' :
+      '<span class="price-ask">' + T('Ціну уточнюйте', 'Цену уточняйте') + '</span>') + '</span>';
+  }
+  function buyFor(k){
+    var v = unitPrice(p, k);
+    if (p.stock === 'out') return '<button class="add-btn buy buy-' + k + '" disabled>' + T('Немає', 'Нет') + '</button>';
+    if (!(v > 0)) return '<a class="add-btn ask-link buy buy-' + k + '" href="' + VIBER_URL + '"><i class="fab fa-viber"></i> ' + T('Запитати', 'Спросить') + '</a>';
+    return '<button class="add-btn buy buy-' + k + '" onclick="APP.addToCart(\'' + p.id + '\',\'' + k + '\')"><i class="fas fa-plus"></i> ' + T('У кошик', 'В корзину') + '</button>';
+  }
+  var infoBtn = '<button class="info-btn" aria-label="Info" onclick="APP.toggleDesc(\'' + p.id + '\',this)"><i class="fas fa-info"></i></button>';
+  var videoLink = p.video ? '<a class="video-link" href="' + esc(p.video) + '" target="_blank" rel="noopener" onclick="return APP.openVideo(\'' + p.id + '\');"><i class="fab fa-youtube"></i> ' + T('Відео про сорт', 'Видео о сорте') + '</a>' : '';
+  var qty = p.stock === 'out' ? '' : '<input type="number" min="1" value="1" class="qty-input" id="qty-' + p.id + '" aria-label="Qty">';
+  return '<div class="product" id="p-' + p.id + '" data-t="' + t + '">' +
+    '<div class="product-gallery" data-gallery-id="' + p.id + '">' + badge + stockBadge + imgs + dots + '</div>' +
+    '<div class="card-body">' +
+      '<h3>' + esc(p.name) + '</h3>' +
+      (T(p.short_uk, p.short_ru) ? '<p class="short">' + esc(T(p.short_uk, p.short_ru)) + '</p>' : '') +
+      kindBar +
+      '<div class="price-row"><div class="price">' + priceFor('c') + priceFor('s') + '</div></div>' +
+      '<div class="product-actions">' + qty + infoBtn + buyFor('c') + buyFor('s') + '</div>' +
+      videoLink +
+    '</div>' +
+    '<div class="product-description" id="desc-' + p.id + '">' + renderDesc(p) + '</div></div>';
+}
+
+function ytId(u){
+  var m = String(u || '').match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([A-Za-z0-9_-]{11})/);
+  return m ? m[1] : '';
+}
+function openVideo(id){
+  var p = PRODUCTS.find(function(x){ return x.id === id; });
+  if (!p || !p.video) return true;
+  var v = ytId(p.video);
+  if (!v) return true;
+  var lb = document.createElement('div');
+  lb.className = 'lightbox';
+  lb.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v + '?autoplay=1&rel=0" title="' + esc(p.name) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="width:min(900px,100%);aspect-ratio:16/9;height:auto;border:0;border-radius:10px;background:#000;cursor:auto"></iframe>';
+  lb.onclick = function(){ lb.remove(); };
+  document.body.appendChild(lb);
+  return false;
+}
+
+function openImage(src){
+  var lb = document.createElement('div');
+  lb.className = 'lightbox';
+  lb.innerHTML = '<img alt="">';
+  lb.firstChild.src = src;
+  lb.onclick = function(){ lb.remove(); };
+  document.body.appendChild(lb);
+}
+
+function renderDesc(p){
+  var html = '';
+  if (p.specs && p.specs.length) {
+    html += '<ul>';
+    p.specs.forEach(function(s){
+      var label = currentLanguage === 'uk' ? s[0] : s[1];
+      var value = currentLanguage === 'uk' ? s[2] : s[3];
+      html += '<li><strong>' + esc(label) + '</strong><span>' + esc(value) + '</span></li>';
+    });
+    html += '</ul>';
+  }
+  var desc = p['desc_' + currentLanguage] || p.desc_uk || '';
+  if (desc) html += '<p style="margin-top:12px;line-height:1.6;white-space:pre-line">' + esc(desc) + '</p>';
+  return html;
+}
+
+function changePhoto(id, idx){
+  var g = document.querySelector('[data-gallery-id="' + id + '"]');
+  if (!g) return;
+  g.querySelectorAll('img').forEach(function(im, i){ im.classList.toggle('active', i === idx); });
+  var prod = g.closest('.product');
+  if (prod) prod.querySelectorAll('.gallery-btn').forEach(function(b, i){ b.classList.toggle('active', i === idx); });
+}
+
+function toggleDesc(id, btn){
+  var d = document.getElementById('desc-' + id);
+  if (!d) return;
+  var open = d.classList.contains('open');
+  document.querySelectorAll('.product-description.open').forEach(function(x){ x.classList.remove('open'); });
+  document.querySelectorAll('.info-btn i').forEach(function(i){ i.className = 'fas fa-info'; });
+  if (!open) { d.classList.add('open'); btn.querySelector('i').className = 'fas fa-times'; }
+}
+
+function onSearchInput(e){
+  currentSearch = e.target.value;
+  var clearBtn = document.getElementById('search-clear');
+  if (clearBtn) clearBtn.classList.toggle('show', currentSearch.length > 0);
+  renderProducts();
+}
+
+function clearSearch(){
+  currentSearch = '';
+  var inp = document.getElementById('search-input');
+  if (inp) { inp.value = ''; inp.focus(); }
+  var clearBtn = document.getElementById('search-clear');
+  if (clearBtn) clearBtn.classList.remove('show');
+  renderProducts();
+}
+
+function addToCart(id, t){
+  t = t === 's' ? 's' : 'c';
+  var p = PRODUCTS.find(function(x){ return x.id === id; });
+  if (!p || !(unitPrice(p, t) > 0) || p.stock === 'out') return;
+  var inp = document.getElementById('qty-' + id);
+  var qty = Math.max(1, parseInt(inp ? inp.value : 1) || 1);
+  var ex = cart.find(function(x){ return x.id === id && (x.t || 'c') === t; });
+  if (ex) ex.qty += qty; else cart.push({ id: id, qty: qty, t: t });
+  saveCart(); renderCart();
+  notify(T('Додано: ', 'Добавлено: ') + p.name + ' (' + kindName(t) + ', ' + qty + ' шт.)');
+  var tg = document.querySelector('.cart-toggle');
+  if (tg) { tg.classList.remove('pulse'); void tg.offsetWidth; tg.classList.add('pulse'); }
+}
+
+function updateQty(id, t, delta){
+  var it = cart.find(function(x){ return x.id === id && (x.t || 'c') === t; });
+  if (!it) return;
+  it.qty += delta;
+  if (it.qty < 1) cart = cart.filter(function(x){ return x !== it; });
+  saveCart(); renderCart();
+}
+
+function removeFromCart(id, t){
+  cart = cart.filter(function(x){ return !(x.id === id && (x.t || 'c') === t); });
+  saveCart(); renderCart();
+}
+
+function renderCart(){
+  var ci = document.getElementById('cart-items'), ct = document.getElementById('cart-total'), cc = document.getElementById('cart-count'), vb = document.getElementById('cart-viber-btn');
+  if (!cart.length) {
+    ci.innerHTML = '<p style="text-align:center;padding:20px;color:#666">' + T('Поки що порожньо', 'Пока пусто') + '</p>';
+    ct.innerHTML = T('Сума:', 'Сумма:') + ' 0 ₴';
+    cc.style.display = 'none';
+    vb.disabled = true;
+    return;
+  }
+  var total = 0, count = 0;
+  ci.innerHTML = cart.map(function(it){
+    var p = PRODUCTS.find(function(x){ return x.id === it.id; });
+    if (!p) return '';
+    var t = it.t || 'c', price = unitPrice(p, t), sum = price * it.qty;
+    total += sum; count += it.qty;
+    return '<div class="cart-item"><div class="cart-item-name">' + esc(p.name) + ' <em>(' + kindName(t) + ')</em></div>' +
+      '<div class="cart-item-sub">' + fmt(price) + ' ₴ × ' + it.qty + ' = <strong>' + fmt(sum) + ' ₴</strong></div>' +
+      '<div class="cart-item-controls"><button class="qty-btn" onclick="APP.updateQty(\'' + it.id + '\',\'' + t + '\',-1)">−</button>' +
+      '<span class="qty-val">' + it.qty + '</span>' +
+      '<button class="qty-btn" onclick="APP.updateQty(\'' + it.id + '\',\'' + t + '\',1)">+</button>' +
+      '<button class="rm" onclick="APP.removeFromCart(\'' + it.id + '\',\'' + t + '\')">×</button></div></div>';
+  }).join('');
+  ct.innerHTML = T('Сума:', 'Сумма:') + ' <strong>' + fmt(total) + ' ₴</strong>';
+  cc.textContent = count;
+  cc.style.display = 'flex';
+  vb.disabled = false;
+}
+
+function toggleCart(){ document.getElementById('cart-container').classList.toggle('show'); }
+
+function changeLanguage(lang){
+  if (lang === currentLanguage) return;
+  currentLanguage = lang;
+  document.documentElement.lang = lang === 'ru' ? 'ru' : 'uk';
+  storage.set('grapeLanguage', lang);
+  document.querySelectorAll('.lang-btn').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-lang') === lang); });
+  applyLanguageToStatic();
+  renderProducts();
+  renderCart();
+}
+
+function notify(msg, type){
+  document.querySelectorAll('.notification').forEach(function(n){ n.remove(); });
+  var n = document.createElement('div');
+  n.className = 'notification' + (type === 'error' ? ' error' : '');
+  n.textContent = msg;
+  document.body.appendChild(n);
+  setTimeout(function(){ n.remove(); }, 2800);
+}
+
+function buildOrderText(){
+  var total = 0, lines = '';
+  cart.forEach(function(it){
+    var p = PRODUCTS.find(function(x){ return x.id === it.id; });
+    if (!p) return;
+    var t = it.t || 'c', price = unitPrice(p, t), sum = price * it.qty;
+    total += sum;
+    lines += '• ' + p.name + ' (' + kindName(t) + ') — ' + it.qty + ' шт. × ' + fmt(price) + ' = ' + fmt(sum) + ' грн\n';
+  });
+  return T('🍇 Замовлення', '🍇 Заказ') + '\n\n' + lines + '\n' +
+    T('Разом', 'Итого') + ': ' + fmt(total) + ' грн\n\n' +
+    T('Ім\'я, місто, відділення Нової пошти:', 'Имя, город, отделение Новой почты:') + '\n';
+}
+
+function sendViberOrder(){
+  if (!cart.length) { notify(T('Кошик порожній!', 'Корзина пуста!'), 'error'); return; }
+  var old = document.getElementById('order-modal');
+  if (old) old.remove();
+  var m = document.createElement('div');
+  m.className = 'viber-modal';
+  m.id = 'order-modal';
+  m.innerHTML = '<div class="viber-modal-content"><button class="viber-modal-close" aria-label="Закрити" onclick="document.getElementById(\'order-modal\').remove()">&times;</button>' +
+    '<div style="padding:26px">' +
+    '<h2 style="color:var(--forest);font-size:2em;margin-bottom:8px">' + T('Ваше замовлення', 'Ваш заказ') + '</h2>' +
+    '<p style="color:var(--ink-muted);font-size:.9em;margin-bottom:12px">' + T('Допишіть внизу ім\'я, місто та відділення Нової пошти, потім натисніть кнопку: текст скопіюється і відкриється Viber.', 'Допишите внизу имя, город и отделение Новой почты, затем нажмите кнопку: текст скопируется и откроется Viber.') + '</p>' +
+    '<textarea id="order-text" class="order-text"></textarea>' +
+    '<div id="order-hint" style="font-size:.88em;margin:8px 0;min-height:20px"></div>' +
+    '<button onclick="APP.copyAndOpen()" style="width:100%;background:var(--viber);color:#fff;padding:14px;border:none;border-radius:50px;font-weight:bold;font-size:15px;cursor:pointer"><i class="fab fa-viber"></i> ' + T('Скопіювати і відкрити Viber', 'Скопировать и открыть Viber') + '</button>' +
+    '<div style="text-align:center;margin-top:12px;font-size:.85em;color:var(--ink-muted)">' + T('Немає Viber?', 'Нет Viber?') + ' <a href="tel:+380683672422" style="color:var(--forest);font-weight:600">' + T('Зателефонуйте', 'Позвоните') + '</a></div>' +
+    '</div></div>';
+  document.body.appendChild(m);
+  document.getElementById('order-text').value = buildOrderText();
+}
+
+function legacyCopy(ta){
+  ta.focus(); ta.select();
+  try { ta.setSelectionRange(0, 99999); return document.execCommand('copy'); } catch(e){ return false; }
+}
+
+function copyAndOpen(){
+  var ta = document.getElementById('order-text');
+  var hint = document.getElementById('order-hint');
+  if (!ta || !hint) return;
+  function done(ok){
+    if (ok) {
+      hint.style.color = '#1e6b3a';
+      hint.textContent = T('✅ Скопійовано! Відкриваю Viber — вставте текст у чат.', '✅ Скопировано! Открываю Viber — вставьте текст в чат.');
+      setTimeout(function(){ location.href = VIBER_URL; }, 700);
+    } else {
+      ta.focus(); ta.select();
+      hint.style.color = '#c62828';
+      hint.textContent = T('Скопіюйте виділений текст вручну і відкрийте Viber.', 'Скопируйте выделенный текст вручную и откройте Viber.');
+    }
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(ta.value).then(function(){ done(true); }).catch(function(){ done(legacyCopy(ta)); });
+  } else { done(legacyCopy(ta)); }
+}
+
+window.APP = {
+  changePhoto: changePhoto, toggleDesc: toggleDesc, addToCart: addToCart,
+  updateQty: updateQty, removeFromCart: removeFromCart, toggleCart: toggleCart,
+  sendViberOrder: sendViberOrder, copyAndOpen: copyAndOpen, setKind: setKind,
+  openVideo: openVideo, setFilter: setFilter, clearSearch: clearSearch
+};
+
+// ============ ADMIN (3 кліки по назві) ============
+var admWorking = [], admEditing = null, admDirty = false;
+
+function openAdmin(){
+  if (document.getElementById('admin-overlay')) return;
+  admWorking = JSON.parse(JSON.stringify(PRODUCTS));
+  admEditing = null; admDirty = false;
+  var el = document.createElement('div');
+  el.id = 'admin-overlay';
+  el.innerHTML = '<div class="adm-panel">' +
+    '<div class="adm-header"><h2>⚙️ Адмінка</h2>' +
+    '<div class="adm-actions">' +
+    '<button class="adm-btn adm-btn-add" onclick="ADMIN.addNew()">+ Додати</button>' +
+    '<button class="adm-btn adm-btn-import" onclick="ADMIN.importJSON()">📥 Імпорт JSON</button>' +
+    '<button class="adm-btn adm-btn-export" onclick="ADMIN.exportJSON()">📤 Експорт JSON</button>' +
+    '<button class="adm-btn adm-btn-export" onclick="ADMIN.exportHTML()">⬇ Скачати HTML</button>' +
+    '<button class="adm-btn adm-btn-close" onclick="ADMIN.close()">✕ Закрити</button>' +
+    '</div></div>' +
+    '<div class="adm-note">Змініть товари → «Скачати HTML» → замініть файл → Commit + Push.</div>' +
+    '<div class="adm-list" id="adm-list"></div></div>';
+  document.body.appendChild(el);
+  document.body.style.overflow = 'hidden';
+  renderAdmList();
+}
+
+function renderAdmList(){
+  var list = document.getElementById('adm-list');
+  if (!list) return;
+  list.innerHTML = admWorking.map(function(p, i){
+    return '<div class="adm-row">' +
+      '<div class="adm-row-name">' + (i+1) + '. ' + esc(p.name) + '</div>' +
+      '<div class="adm-row-price">' + fmt(p.price) + ' ₴</div>' +
+      '<button class="adm-mini adm-mini-edit" onclick="ADMIN.edit(' + i + ')">✎</button>' +
+      '<button class="adm-mini adm-mini-del" onclick="ADMIN.del(' + i + ')">×</button></div>';
+  }).join('');
+}
+
+function renderAdmEdit(){
+  var list = document.getElementById('adm-list');
+  if (!list) return;
+  if (admEditing === null) { renderAdmList(); return; }
+  var p = admWorking[admEditing];
+  if (!p) { admEditing = null; renderAdmList(); return; }
+  var specsHtml = (p.specs || []).map(function(s, i){
+    return '<tr><td><input type="text" value="' + escA(s[0]||'') + '" oninput="ADMIN.setSpec('+i+',0,this.value)"></td>' +
+      '<td><input type="text" value="' + escA(s[1]||'') + '" oninput="ADMIN.setSpec('+i+',1,this.value)"></td>' +
+      '<td><input type="text" value="' + escA(s[2]||'') + '" oninput="ADMIN.setSpec('+i+',2,this.value)"></td>' +
+      '<td><input type="text" value="' + escA(s[3]||'') + '" oninput="ADMIN.setSpec('+i+',3,this.value)"></td>' +
+      '<td><button onclick="ADMIN.rmSpec('+i+')" style="background:#e74c3c;color:#fff;border:0;width:24px;height:24px;border-radius:4px;cursor:pointer">×</button></td></tr>';
+  }).join('');
+  list.innerHTML = '<div class="adm-edit-form"><h3>✎ Редагування</h3>' +
+    '<div class="adm-grid2"><div class="adm-field"><label>ID</label><input type="text" value="' + escA(p.id) + '" oninput="ADMIN.setField(\'id\',this.value)"></div>' +
+    '<div class="adm-field"><label>Ціна чубука ₴</label><input type="number" value="' + p.price + '" oninput="ADMIN.setField(\'price\',parseInt(this.value)||0)"></div></div>' +
+    '<div class="adm-field"><label>Назва</label><input type="text" value="' + escA(p.name) + '" oninput="ADMIN.setField(\'name\',this.value)"></div>' +
+    '<div class="adm-grid2"><div class="adm-field"><label>Категорія</label><select onchange="ADMIN.setField(\'cat\',this.value)"><option value=""' + (p.cat===''?' selected':'') + '>Звичайний</option><option value="new"' + (p.cat==='new'?' selected':'') + '>Новинка</option></select></div>' +
+    '<div class="adm-field"><label>Ціна саджанця ₴</label><input type="number" value="' + (p.sapling||'') + '" oninput="ADMIN.setField(\'sapling\',parseInt(this.value)||0)"></div></div>' +
+    '<div class="adm-field"><label>Відео (YouTube)</label><input type="text" value="' + escA(p.video||'') + '" oninput="ADMIN.setField(\'video\',this.value.trim())"></div>' +
+    '<div class="adm-field"><label>Наявність</label><select onchange="ADMIN.setField(\'stock\',this.value)"><option value=""' + (!p.stock?' selected':'') + '>В наявності</option><option value="order"' + (p.stock==='order'?' selected':'') + '>Під замовлення</option><option value="out"' + (p.stock==='out'?' selected':'') + '>Немає в наявності</option></select></div>' +
+    '<div class="adm-field"><label>Фото (URL з нового рядка)</label><textarea rows="3" oninput="ADMIN.setField(\'img\',this.value.split(\'\\n\').map(function(s){return s.trim()}).filter(Boolean))">' + escA((p.img||[]).join('\n')) + '</textarea></div>' +
+    '<div class="adm-grid2"><div class="adm-field"><label>Коротко UK</label><textarea oninput="ADMIN.setField(\'short_uk\',this.value)">' + escA(p.short_uk||'') + '</textarea></div>' +
+    '<div class="adm-field"><label>Коротко RU</label><textarea oninput="ADMIN.setField(\'short_ru\',this.value)">' + escA(p.short_ru||'') + '</textarea></div></div>' +
+    '<div class="adm-grid2"><div class="adm-field"><label>Опис UK</label><textarea oninput="ADMIN.setField(\'desc_uk\',this.value)">' + escA(p.desc_uk||'') + '</textarea></div>' +
+    '<div class="adm-field"><label>Опис RU</label><textarea oninput="ADMIN.setField(\'desc_ru\',this.value)">' + escA(p.desc_ru||'') + '</textarea></div></div>' +
+    '<div class="adm-field"><label>Характеристики</label><table style="width:100%;font-size:11px"><tbody>' + specsHtml + '</tbody></table>' +
+    '<button onclick="ADMIN.addSpec()" style="margin-top:6px;padding:7px;background:#f0f0f0;border:2px dashed #bbb;border-radius:6px;cursor:pointer;width:100%;font-size:12px;font-weight:600">+ Додати характеристику</button></div>' +
+    '<div class="adm-save-row"><button class="adm-save-btn" onclick="ADMIN.save()">✓ Зберегти</button>' +
+    '<button class="adm-cancel-btn" onclick="ADMIN.cancel()">Скасувати</button></div></div>';
+}
+
+function escA(s){ return String(s||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;'); }
+
+var ADMIN = {
+  close: function(){
+    if (admDirty && !confirm('Незбережені зміни. Закрити?')) return;
+    var el = document.getElementById('admin-overlay'); if (el) el.remove();
+    document.body.style.overflow = '';
+  },
+  edit: function(i){ admEditing = i; renderAdmEdit(); },
+  cancel: function(){ admEditing = null; renderAdmList(); },
+  setField: function(k, v){ if (admEditing !== null) { admWorking[admEditing][k] = v; admDirty = true; } },
+  setSpec: function(i, f, v){
+    if (admEditing === null) return;
+    var p = admWorking[admEditing];
+    if (!p.specs) p.specs = [];
+    if (!p.specs[i]) p.specs[i] = ['','','',''];
+    p.specs[i][f] = v; admDirty = true;
+  },
+  addSpec: function(){
+    if (admEditing === null) return;
+    var p = admWorking[admEditing]; if (!p.specs) p.specs = [];
+    p.specs.push(['','','','']); admDirty = true; renderAdmEdit();
+  },
+  rmSpec: function(i){
+    if (admEditing === null) return;
+    admWorking[admEditing].specs.splice(i, 1); admDirty = true; renderAdmEdit();
+  },
+  save: function(){
+    if (admEditing === null) return;
+    var p = admWorking[admEditing];
+    if (!p.name || !p.id) { alert('Заповніть назву та ID'); return; }
+    admEditing = null; admDirty = true; renderAdmList(); notify('Збережено');
+  },
+  addNew: function(){
+    var name = prompt('Назва нового товару:');
+    if (!name || !name.trim()) return;
+    admWorking.unshift({ id: 'p_' + Date.now(), name: name.trim(), price: 100, cat: '', img: [], short_uk: '', short_ru: '', desc_uk: '', desc_ru: '', specs: [] });
+    admEditing = 0; admDirty = true; renderAdmEdit();
+  },
+  del: function(i){
+    if (!confirm('Видалити "' + admWorking[i].name + '?"')) return;
+    admWorking.splice(i, 1); admEditing = null; admDirty = true; renderAdmList();
+  },
+  importJSON: function(){
+    var modal = document.createElement('div');
+    modal.className = 'adm-json-modal';
+    modal.innerHTML = '<div class="adm-json-box"><h3>📥 Імпорт з JSON</h3><textarea id="import-json"></textarea>' +
+      '<button style="background:#27ae60;color:#fff" onclick="ADMIN.doImport()">✓ Імпортувати</button>' +
+      '<button style="background:#f0f0f0;color:#555" onclick="this.closest(\'.adm-json-modal\').remove()">Скасувати</button></div>';
+    document.body.appendChild(modal);
+  },
+  doImport: function(){
+    try {
+      var arr = JSON.parse(document.getElementById('import-json').value);
+      if (!Array.isArray(arr)) throw new Error('Це не масив');
+      var added = 0;
+      arr.forEach(function(item){
+        if (!item.id || !item.name) return;
+        if (admWorking.some(function(x){ return x.id === item.id; })) item.id = item.id + '_' + Date.now();
+        admWorking.push({
+          id: item.id, name: item.name, price: item.price || 100,
+          cat: item.cat || '', stock: item.stock || '', sapling: item.sapling || 0,
+          video: item.video || '', img: item.img || [],
+          short_uk: item.short_uk || '', short_ru: item.short_ru || '',
+          desc_uk: item.desc_uk || '', desc_ru: item.desc_ru || '', specs: item.specs || []
+        });
+        added++;
+      });
+      document.querySelector('.adm-json-modal').remove();
+      admDirty = true; renderAdmList(); alert('Імпортовано: ' + added);
+    } catch(e){ alert('Помилка JSON: ' + e.message); }
+  },
+  exportJSON: function(){
+    var blob = new Blob([JSON.stringify(admWorking, null, 2)], { type: 'application/json' });
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'products-backup.json'; a.click();
+  },
+  exportHTML: function(){
+    PRODUCTS.length = 0; admWorking.forEach(function(x){ PRODUCTS.push(x); });
+    renderProducts(); renderCart(); admDirty = false;
+    var productsScript = 'window.PRODUCTS = ' + JSON.stringify(admWorking) + ';';
+    fetch(location.href).then(function(r){ return r.text(); }).then(function(html){
+      var m = html.match(/(<script>\s*window\.PRODUCTS\s*=\s*)[\s\S]*?(\s*<\/script>)/);
+      if (!m) throw new Error('Не знайдено блок PRODUCTS');
+      var newHtml = html.replace(m[0], function(){ return m[1] + productsScript + '\n<\/script>'; });
+      var blob = new Blob([newHtml], { type: 'text/html;charset=utf-8' });
+      var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'index.html'; a.click();
+      alert('✅ index.html скачано.');
+    }).catch(function(){
+      var modal = document.createElement('div'); modal.className = 'adm-json-modal';
+      modal.innerHTML = '<div class="adm-json-box"><h3>📋 Скопіюйте блок</h3><textarea readonly>' + escA(productsScript) + '</textarea>' +
+        '<button style="background:var(--forest);color:#fff" onclick="var t=this.parentNode.querySelector(\'textarea\');t.select();document.execCommand(\'copy\');alert(\'Скопійовано!\')">Скопіювати</button>' +
+        '<button style="background:#f0f0f0;color:#555" onclick="this.closest(\'.adm-json-modal\').remove()">Закрити</button></div>';
+      document.body.appendChild(modal);
+    });
+  }
+};
+window.ADMIN = ADMIN;
+
+if (new URLSearchParams(location.search).get('admin') === '1') setTimeout(openAdmin, 400);
+var clicks = 0, tt;
+document.addEventListener('click', function(e){
+  if (e.target.closest && e.target.closest('.site-title')) {
+    clicks++; clearTimeout(tt); tt = setTimeout(function(){ clicks = 0; }, 800);
+    if (clicks >= 3) { clicks = 0; openAdmin(); }
+  }
+});
+
+function init(){
+  document.querySelectorAll('.lang-btn').forEach(function(b){
+    b.classList.toggle('active', b.getAttribute('data-lang') === currentLanguage);
+    b.addEventListener('click', function(){ changeLanguage(b.getAttribute('data-lang')); });
+  });
+  applyLanguageToStatic();
+  document.documentElement.lang = currentLanguage === 'ru' ? 'ru' : 'uk';
+  var yr = document.getElementById('year'); if (yr) yr.textContent = new Date().getFullYear();
+  document.addEventListener('click', function(e){
+    var im = e.target;
+    if (im && im.tagName === 'IMG' && im.closest && im.closest('.product-gallery')) openImage(im.src);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') { var lb = document.querySelector('.lightbox'); if (lb) lb.remove(); }
+  });
+  var si = document.getElementById('search-input'); if (si) si.addEventListener('input', onSearchInput);
+  renderProducts(); renderCart();
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+else init();
+})();
+</script>
+</body>
+</html>
